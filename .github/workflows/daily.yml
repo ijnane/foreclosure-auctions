@@ -1,0 +1,39 @@
+name: Daily auction scrape
+
+on:
+  schedule:
+    - cron: "0 11 * * *"  # 6 AM Eastern (standard time); 7 AM during daylight saving time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install tools
+        run: |
+          sudo apt-get install -y -qq poppler-utils >/dev/null
+          pip install -q -r requirements.txt pytest
+      - name: Test parsers
+        run: python -m pytest -q tests
+      - name: Scrape the next 7 days
+        run: python -m scraper.run --days 7 --out data/auctions.json
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/auctions.json
+          git diff --cached --quiet || git commit -m "Update auctions $(TZ=America/New_York date +%F)"
+          git push
