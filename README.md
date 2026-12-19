@@ -14,6 +14,10 @@ The online counties include address, judgment amount and assessed value. Lake an
 
 ## How it runs
 
-`.github/workflows/daily.yml` runs every morning (6 AM Eastern), scrapes all five sources, and commits `data/auctions.json`. Run it any time from the Actions tab with "Run workflow".
+`.github/workflows/daily.yml` runs every morning (6 AM Eastern), scrapes all five sources, and commits `docs/auctions.json`. Run it any time from the Actions tab with "Run workflow".
 
 Local run: `pip install -r requirements.txt` (and `pdftotext` from poppler), then `python -m scraper.run`.
+
+## Dashboard
+
+`docs/index.html` is a static, mobile-friendly page that reads `docs/auctions.json`: sales grouped by day, filters by county, search, sort by judgment amount, and links to the auction listing, court record, property appraiser and map.
