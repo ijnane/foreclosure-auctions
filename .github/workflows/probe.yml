@@ -1,0 +1,22 @@
+name: Probe address sources
+
+on:
+  push:
+    paths: [".github/workflows/probe.yml"]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check endpoints
+        shell: bash
+        run: |
+          show() { echo "=== $1"; curl -s -L --max-time 40 -A "Mozilla/5.0" "$1" | head -c "${2:-1500}"; echo; }
+          show "https://gis.lakecountyfl.gov/lakegis/rest/services/PropertyAppraiser/FieldMap/MapServer/layers?f=json" 600
+          show "https://gis.lakecountyfl.gov/lakegis/rest/services/PropertyAppraiser/FieldMap/MapServer/20/query?where=OwnerName+LIKE+%27COMBS+PATRICIA%25%27&outFields=OwnerName,PropertyAddress,ParcelNumber,Exemptions,OwnerAddress,OwnerCity&returnGeometry=false&f=json" 2500
+          show "https://gis.osceola.org/arcgis/rest/services?f=json" 1500
+          show "https://gis.osceola.org/hosting/rest/services?f=json" 1500
+          show "https://www.property-appraiser.org/" 800
+          show "https://ira.property-appraiser.org/PropertySearch/" 800
+          show "https://maps.property-appraiser.org/arcgis/rest/services?f=json" 1500
+          show "https://gis.property-appraiser.org/arcgis/rest/services?f=json" 1500
