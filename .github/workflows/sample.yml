@@ -1,0 +1,39 @@
+name: Collect page samples
+
+# Saves raw pages from each source so the parsers can be written against real HTML.
+on:
+  push:
+    paths: [".github/workflows/sample.yml"]
+  workflow_dispatch:
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Fetch samples
+        run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          mkdir -p s
+          for c in myorangeclerk polk seminole; do
+            jar=s/$c.jar
+            curl -s -L -A "$UA" -c $jar -b $jar -o s/$c-home.html "https://$c.realforeclose.com/index.cfm"
+            curl -s -L -A "$UA" -c $jar -b $jar -o s/$c-calendar.html "https://$c.realforeclose.com/index.cfm?zaction=USER&zmethod=CALENDAR"
+            for d in 0 1 2 3 4 5 6 7 8 9 10; do
+              day=$(date -d "+$d day" +%m/%d/%Y); tag=$(date -d "+$d day" +%Y%m%d)
+              curl -s -L -A "$UA" -c $jar -b $jar -o s/$c-preview-$tag.html "https://$c.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=$day"
+              curl -s -L -A "$UA" -c $jar -b $jar -H "X-Requested-With: XMLHttpRequest" -H "Referer: https://$c.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=$day" \
+                -o s/$c-load-$tag.json "https://$c.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=UPDATE&FNC=LOAD&AREA=W&PageDir=0&doR=1&bypassPage=0&tx=$(date +%s)000"
+              sleep 2
+            done
+          done
+          curl -s -L -A "$UA" -c s/lake.jar -b s/lake.jar -o s/lake-default.html "https://foreclosurecalendar.lakecountyclerkfl.gov/default.aspx"
+          id=$(grep -o 'sale_details.aspx?id=[0-9]*' s/lake-default.html | head -1)
+          [ -n "$id" ] && curl -s -L -A "$UA" -o s/lake-detail.html "https://foreclosurecalendar.lakecountyclerkfl.gov/$id"
+          curl -s -L -A "$UA" -o s/osceola.pdf https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf
+          rm -f s/*.jar
+          ls -la s
+      - uses: actions/upload-artifact@v4
+        with:
+          name: samples
+          path: s
+          retention-days: 3
