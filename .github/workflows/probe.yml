@@ -1,0 +1,24 @@
+name: Probe county sites
+
+# Checks whether GitHub's servers can reach each county's foreclosure source.
+on:
+  push:
+    paths: [".github/workflows/probe.yml"]
+  workflow_dispatch:
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check each source
+        run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+          for url in \
+            https://myorangeclerk.realforeclose.com/index.cfm \
+            https://polk.realforeclose.com/index.cfm \
+            https://seminole.realforeclose.com/index.cfm \
+            https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf \
+            https://www.lakecountyclerkfl.gov/ ; do
+            code=$(curl -s -L --max-time 30 -A "$UA" -o /tmp/out -w "%{http_code}" "$url" || echo ERR)
+            echo "$code $(wc -c < /tmp/out 2>/dev/null) bytes  $url"
+          done
