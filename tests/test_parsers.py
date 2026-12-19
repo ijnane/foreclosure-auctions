@@ -38,3 +38,14 @@ def test_osceola():
     assert len(sales) == 129
     assert sales[0].case_number == "2023 CA 003399 MF"
     assert sales[0].defendant.startswith("DAY, MARY SUE")
+
+
+def test_owner_names():
+    from scraper.addresses import owner_query_names, pick
+
+    assert owner_query_names("PATRICIA M COMBS ET AL") == ["COMBS PATRICIA"]
+    assert owner_query_names("DAY, MARY SUE; et al") == ["DAY MARY"]
+    assert owner_query_names("UNKNOWN PARTIES IN POSSESSION #1") == []
+    assert owner_query_names("THE UNKNOWN HEIRS OF JOHN A SMITH, DECEASED ET AL") == ["SMITH JOHN"]
+    assert pick([{"PropertyAddress": "1 A ST", "Exemptions": ""}, {"PropertyAddress": "2 B ST", "Exemptions": "123"}])["PropertyAddress"] == "2 B ST"
+    assert pick([{"Exemptions": "1"}, {"Exemptions": "2"}]) is None

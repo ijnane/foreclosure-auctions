@@ -111,6 +111,14 @@ function render() {
     ${list.map(card).join("")}`).join("");
 }
 
+function addrNote(s) {
+  const x = s.extra || {};
+  if (s.address && x.address_source) return `<div class="meta">Address matched by owner name, so double-check it.</div>`;
+  if (s.address) return "";
+  if (x.address_candidates?.length) return `<div class="meta">Possible addresses: ${x.address_candidates.map(esc).join("; ")}</div>`;
+  return `<div class="meta">Address not published by the county.</div>`;
+}
+
 function card(s) {
   const title = s.address ? `${esc(s.address)}${s.city_zip ? ", " + esc(s.city_zip) : ""}`
                           : `${esc(s.defendant || s.case_number)}`;
@@ -121,6 +129,7 @@ function card(s) {
       <div class="addr">${title}</div>
       <div class="meta">${esc(s.county)} · Case ${esc(s.case_number)}${s.sale_time ? " · " + esc(s.sale_time) : ""}</div>
       ${parties && s.address ? `<div class="meta">${parties}</div>` : parties && !s.address ? `<div class="meta">Plaintiff: ${esc(s.plaintiff)}</div>` : ""}
+      ${addrNote(s)}
     </div>
     <div class="money">
       ${s.judgment_amount != null ? `<b>${fmt$(s.judgment_amount)}</b><span class="meta">judgment</span>` : ""}
