@@ -1,0 +1,40 @@
+import json
+from datetime import date
+from pathlib import Path
+
+from scraper import lake, osceola, realforeclose
+
+FIX = Path(__file__).parent / "fixtures"
+
+
+def test_realforeclose_orange():
+    data = json.loads((FIX / "orange-load.json").read_text())
+    sales = realforeclose.parse_items(data["retHTML"], "Orange", date(2026, 12, 22), "https://x")
+    assert len(sales) == len(data["rlist"].split(","))
+    first = sales[0]
+    assert first.case_number == "2024-CA-002293-O"
+    assert first.judgment_amount == 271795.53
+    assert first.address and first.city_zip.startswith("ORLANDO")
+
+
+def test_realforeclose_polk_table_layout():
+    data = json.loads((FIX / "polk-load.json").read_text())
+    sales = realforeclose.parse_items(data["retHTML"], "Polk", date(2026, 12, 28), "https://x")
+    assert len(sales) == 9
+    assert all(s.case_number and s.address for s in sales)
+
+
+def test_lake():
+    sales = lake.parse((FIX / "lake-calendar.html").read_text(), date(2026, 12, 19))
+    assert len(sales) > 50
+    assert sales[0].case_number == "2026CA000732"
+    assert sales[0].plaintiff.startswith("CARRINGTON")
+    assert any(s.status.startswith("Canceled") for s in sales)
+    assert max(s.sale_date for s in sales).year == 2027
+
+
+def test_osceola():
+    sales = osceola.parse((FIX / "osceola.txt").read_text())
+    assert len(sales) == 129
+    assert sales[0].case_number == "2023 CA 003399 MF"
+    assert sales[0].defendant.startswith("DAY, MARY SUE")

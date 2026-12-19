@@ -1,5 +1,19 @@
 # foreclosure-auctions
 
-Daily list of foreclosure auctions in the next 7 days for Orange, Osceola, Lake, Polk and Seminole counties (Florida), shown on a small dashboard.
+Daily list of foreclosure auctions in the next 7 days for Orange, Osceola, Lake, Polk and Seminole counties (Florida).
 
-Status: setting up. `probe.yml` checks which county sources GitHub's servers can reach.
+| County | Where sales happen | Source |
+|---|---|---|
+| Orange | Online | myorangeclerk.realforeclose.com |
+| Polk | Online | polk.realforeclose.com |
+| Seminole | Online | seminole.realforeclose.com |
+| Lake | In person, Tavares, 11 AM | foreclosurecalendar.lakecountyclerkfl.gov |
+| Osceola | In person, Kissimmee, 11 AM | Clerk's daily PDF schedule |
+
+The online counties include address, judgment amount and assessed value. Lake and Osceola publish only case number and parties.
+
+## How it runs
+
+`.github/workflows/daily.yml` runs every morning (6 AM Eastern), scrapes all five sources, and commits `data/auctions.json`. Run it any time from the Actions tab with "Run workflow".
+
+Local run: `pip install -r requirements.txt` (and `pdftotext` from poppler), then `python -m scraper.run`.
