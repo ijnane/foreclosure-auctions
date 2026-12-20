@@ -81,21 +81,49 @@ def pick(rows: list[dict]) -> dict | None:
 def _describe(row: dict) -> tuple[str, str]:
     addr = (row.get("PropertyAddress") or "").strip()
     city = ""
-    if addr and addr == (row.get("OwnerAddress") or "").strip():
+    if row.get("City"):  # sources that publish the property's own city and zip
+        city = ", ".join(x for x in [row["City"].strip(), str(row.get("Zip") or "").strip()[:5]] if x)
+    elif addr and addr == (row.get("OwnerAddress") or "").strip():
         city = ", ".join(x for x in [(row.get("OwnerCity") or "").strip(), (row.get("OwnerZip") or "").strip()[:5]] if x)
     return addr, city
 
 
 def fill_lake(sales: list[Sale]) -> None:
     session = new_session()
+    _fill(sales, "Lake", lambda d: lake_candidates(session, d),
+          "Matched by owner name at the Lake County Property Appraiser")
+
+
+def fill_osceola(sales: list[Sale]) -> None:
+    from . import osceola_parcels
+
+    targets = [s for s in sales if s.county == "Osceola" and not s.address and s.defendant]
+    if not targets:
+        return
+    wanted = {s.defendant: owner_query_names(s.defendant) for s in targets}
+    found = osceola_parcels.find_owners({p for names in wanted.values() for p in names})
+
+    def candidates(defendant: str) -> list[dict]:
+        for prefix in wanted.get(defendant, []):
+            if found.get(prefix):
+                return found[prefix]
+        return []
+
+    _fill(sales, "Osceola", candidates,
+          "Matched by owner name in the Florida Department of Revenue tax roll for Osceola")
+
+
+def _fill(sales: list[Sale], county: str, lookup, source: str) -> None:
     cache: dict[str, list[dict]] = {}
     for sale in sales:
-        if sale.county != "Lake" or sale.address or not sale.defendant:
+        if sale.county != county or sale.address or not sale.defendant:
             continue
         try:
-            rows = cache.setdefault(sale.defendant, lake_candidates(session, sale.defendant))
+            if sale.defendant not in cache:
+                cache[sale.defendant] = lookup(sale.defendant)
+            rows = cache[sale.defendant]
         except Exception:
-            log.exception("Lake address lookup failed for %s", sale.case_number)
+            log.exception("%s address lookup failed for %s", county, sale.case_number)
             continue
         best = pick(rows)
         if best:
@@ -104,10 +132,10 @@ def fill_lake(sales: list[Sale]) -> None:
             sale.parcel_url = (best.get("PropertyLink") or "").strip()
             if best.get("TotalJustValue"):
                 sale.assessed_value = float(best["TotalJustValue"])
-            sale.extra["address_source"] = "Matched by owner name at the Lake County Property Appraiser"
+            sale.extra["address_source"] = source
         elif rows:
             sale.extra["address_candidates"] = [
                 " ".join(x for x in _describe(r) if x) + f" ({(r.get('OwnerName') or '').strip()})" for r in rows[:5]
             ]
-    found = sum(1 for s in sales if s.county == "Lake" and s.address)
-    log.info("Lake addresses: %d of %d sales matched", found, sum(1 for s in sales if s.county == "Lake"))
+    found = sum(1 for s in sales if s.county == county and s.address)
+    log.info("%s addresses: %d of %d sales matched", county, found, sum(1 for s in sales if s.county == county))

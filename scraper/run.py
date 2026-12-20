@@ -39,6 +39,10 @@ def collect(today: date, days: int) -> tuple[list[Sale], dict[str, str]]:
         addresses.fill_lake(in_window)
     except Exception:
         log.exception("Lake address lookup failed")
+    try:
+        addresses.fill_osceola(in_window)
+    except Exception:
+        log.exception("Osceola address lookup failed")
     flags.apply(in_window)
     return in_window, errors
 

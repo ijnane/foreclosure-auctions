@@ -67,3 +67,20 @@ def test_flags():
     small = Sale(county="Orange", sale_date=date(2026, 12, 22), case_number="3", judgment_amount=8000, assessed_value=300000)
     f, _ = flags_for(small)
     assert any(x["basis"] == "estimated" and "HOA" in x["text"] for x in f)
+
+
+def test_osceola_owner_match():
+    from scraper import addresses
+    from scraper.common import Sale
+    from scraper.osceola_parcels import find_owners
+
+    rows = [
+        {"OWN_NAME": "BERGES OSWALDO DAVID", "PHY_ADDR1": "3824 BLUE DASHER DR", "PHY_CITY": "KISSIMMEE", "PHY_ZIPCD": "34744", "PARCEL_ID": "1", "JV": "445800", "JV_HMSTD": ""},
+        {"OWN_NAME": "BERGESON ANNA", "PHY_ADDR1": "9 X ST", "PHY_CITY": "ST CLOUD", "PHY_ZIPCD": "34769", "PARCEL_ID": "2", "JV": "1", "JV_HMSTD": ""},
+    ]
+    found = find_owners({"BERGES OSWALDO"}, rows)
+    assert [c["ParcelNumber"] for c in found["BERGES OSWALDO"]] == ["1"]
+
+    sale = Sale(county="Osceola", sale_date=date(2027, 1, 5), case_number="x", defendant="BERGES, OSWALDO DAVID; et al")
+    addresses._fill([sale], "Osceola", lambda d: found["BERGES OSWALDO"], "test")
+    assert sale.address == "3824 BLUE DASHER DR" and sale.city_zip == "KISSIMMEE, 34744"

@@ -4,6 +4,14 @@ on:
   schedule:
     - cron: "0 11 * * *"  # 6 AM Eastern (standard time); 7 AM during daylight saving time
   workflow_dispatch:
+    inputs:
+      days:
+        description: "Days ahead to collect"
+        default: "7"
+      dry_run:
+        description: "Skip saving results (for testing)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -22,6 +30,12 @@ jobs:
         with:
           python-version: "3.12"
           cache: pip
+      - name: Restore tax roll cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/nal
+          key: nal-${{ github.run_id }}
+          restore-keys: nal-
       - name: Install tools
         run: |
           sudo apt-get install -y -qq poppler-utils >/dev/null
@@ -29,8 +43,20 @@ jobs:
       - name: Test parsers
         run: python -m pytest -q tests
       - name: Scrape the next 7 days
-        run: python -m scraper.run --days 7 --out docs/auctions.json
+        run: python -m scraper.run --days "${{ inputs.days || '7' }}" --out docs/auctions.json
+      - name: Summarize addresses
+        run: |
+          python - <<'PY'
+          import json, collections
+          d = json.load(open("docs/auctions.json"))
+          c = collections.Counter((s["county"], bool(s["address"])) for s in d["sales"])
+          print(sorted(c.items()))
+          for s in d["sales"]:
+              if s["county"] == "Osceola":
+                  print(s["sale_date"], s["defendant"][:40], "->", s["address"], s["city_zip"], s["extra"].get("address_candidates", "")[:2] if s["extra"].get("address_candidates") else "")
+          PY
       - name: Save results
+        if: ${{ !inputs.dry_run }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
