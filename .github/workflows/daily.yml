@@ -7,7 +7,7 @@ on:
     inputs:
       days:
         description: "Days ahead to collect"
-        default: "7"
+        default: "21"
       dry_run:
         description: "Skip saving results (for testing)"
         type: boolean
@@ -42,8 +42,8 @@ jobs:
           pip install -q -r requirements.txt pytest
       - name: Test parsers
         run: python -m pytest -q tests
-      - name: Scrape the next 7 days
-        run: python -m scraper.run --days "${{ inputs.days || '7' }}" --out docs/auctions.json
+      - name: Scrape the next 21 days
+        run: python -m scraper.run --days "${{ inputs.days || '21' }}" --out docs/auctions.json
       - name: Summarize addresses
         run: |
           python - <<'PY'

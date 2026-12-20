@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Foreclosure auctions · next 7 days</title>
+<title>Foreclosure auctions · next 3 weeks</title>
 <style>
   :root {
     --bg: #f6f5f2; --card: #fff; --ink: #1d1d1b; --muted: #6b6a66; --line: #e4e2dc;
@@ -60,13 +60,18 @@
 </head>
 <body>
 <header>
-  <h1>Foreclosure auctions, next 7 days</h1>
+  <h1>Upcoming foreclosure auctions</h1>
   <div class="sub" id="updated">Loading…</div>
   <div class="warn" id="errors"></div>
   <div class="stats" id="stats"></div>
 </header>
 <div class="controls"><div class="in">
   <input type="search" id="q" placeholder="Search address, case, plaintiff…">
+  <select id="range">
+    <option value="21">Next 3 weeks</option>
+    <option value="7">This week (7 days)</option>
+    <option value="14">Next 2 weeks</option>
+  </select>
   <select id="county"><option value="">All counties</option></select>
   <select id="sort">
     <option value="date">Sort by date</option>
@@ -84,7 +89,8 @@ const fmt$ = v => v == null ? "" : v.toLocaleString("en-US", { style: "currency"
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const isCancel = s => !/^scheduled$/i.test(s.status || "");
 const dayLabel = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
-let data = { sales: [] };
+let data = { sales: [], window: {} };
+const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
 
 const $ = id => document.getElementById(id);
 COUNTIES.forEach(c => $("county").insertAdjacentHTML("beforeend", `<option>${c}</option>`));
@@ -93,7 +99,9 @@ function render() {
   const q = $("q").value.trim().toLowerCase();
   const county = $("county").value;
   const showCancel = $("showCancel").checked;
+  const inRange = s => s.sale_date <= addDays(data.window.start, +$("range").value);
   let rows = data.sales.filter(s =>
+    inRange(s) &&
     (!county || s.county === county) &&
     (showCancel || !isCancel(s)) &&
     (!$("riskOnly").checked || (s.extra?.flags || []).some(f => f.level === "warn")) &&
@@ -105,7 +113,7 @@ function render() {
 
   // County tiles count active (not canceled) sales.
   $("stats").innerHTML = COUNTIES.map(c => {
-    const n = data.sales.filter(s => s.county === c && !isCancel(s)).length;
+    const n = data.sales.filter(s => s.county === c && !isCancel(s) && inRange(s)).length;
     return `<div class="stat ${county === c ? "on" : ""}" data-c="${c}"><b>${n}</b><span>${c}</span></div>`;
   }).join("");
   document.querySelectorAll(".stat").forEach(el => el.onclick = () => {
@@ -171,7 +179,7 @@ function card(s) {
   </div>`;
 }
 
-["q", "county", "sort", "showCancel", "riskOnly"].forEach(id => $(id).addEventListener("input", render));
+["q", "range", "county", "sort", "showCancel", "riskOnly"].forEach(id => $(id).addEventListener("input", render));
 
 fetch("auctions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   data = d;

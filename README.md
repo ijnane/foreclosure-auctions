@@ -1,6 +1,6 @@
 # foreclosure-auctions
 
-Daily list of foreclosure auctions in the next 7 days for Orange, Osceola, Lake, Polk and Seminole counties (Florida).
+Daily list of foreclosure auctions in the next 21 days for Orange, Osceola, Lake, Polk and Seminole counties (Florida).
 
 | County | Where sales happen | Source |
 |---|---|---|

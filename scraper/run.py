@@ -1,6 +1,6 @@
-"""Collect foreclosure sales for the next 7 days across the five counties and write docs/auctions.json.
+"""Collect foreclosure sales for the next 21 days across the five counties and write docs/auctions.json.
 
-Usage: python -m scraper.run [--days 7] [--out docs/auctions.json]
+Usage: python -m scraper.run [--days 21] [--out docs/auctions.json]
 """
 
 from __future__ import annotations
@@ -49,7 +49,7 @@ def collect(today: date, days: int) -> tuple[list[Sale], dict[str, str]]:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--days", type=int, default=7)
+    ap.add_argument("--days", type=int, default=21)
     ap.add_argument("--out", default="docs/auctions.json")
     args = ap.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
