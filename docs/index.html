@@ -120,6 +120,13 @@ function render() {
     ${list.map(card).join("")}`).join("");
 }
 
+// Zillow address search, e.g. https://www.zillow.com/homes/2913-EAGLE-LAKE-DR-ORLANDO-FL-32837_rb/
+function zillowUrl(s) {
+  const cz = (s.city_zip || "").replace(/\bFL\b-?/i, "").split(",").map(x => x.trim()).filter(Boolean);
+  const q = [s.address.replace(/\s+UNI?T?$/i, ""), ...(cz.length ? cz.slice(0, 1) : [s.county + " County"]), "FL", ...cz.slice(1)].join(" ");
+  return "https://www.zillow.com/homes/" + encodeURIComponent(q.replace(/[^\w\s-]/g, "").trim().replace(/\s+/g, "-")) + "_rb/";
+}
+
 function addrNote(s) {
   const x = s.extra || {};
   if (s.address && x.address_source) return `<div class="meta">Address matched by owner name, so double-check it.</div>`;
@@ -158,6 +165,7 @@ function card(s) {
       ${s.case_url ? `<a href="${esc(s.case_url)}" target="_blank" rel="noopener">${s.county === "Orange" ? "Final judgment" : "Court records"}</a>` : ""}
       ${s.extra?.records_search_url && s.extra.records_search_url !== s.case_url ? `<a href="${esc(s.extra.records_search_url)}" target="_blank" rel="noopener">Search liens and records</a>` : ""}
       ${s.parcel_url && s.parcel_id ? `<a href="${esc(s.parcel_url)}" target="_blank" rel="noopener">Property appraiser</a>` : ""}
+      ${s.address ? `<a href="${zillowUrl(s)}" target="_blank" rel="noopener">Zillow</a>` : ""}
       ${s.address ? `<a href="https://maps.google.com/?q=${encodeURIComponent(s.address + " " + s.city_zip)}" target="_blank" rel="noopener">Map</a>` : ""}
     </div>
   </div>`;
