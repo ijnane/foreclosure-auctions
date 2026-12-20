@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:02:28-05:00",
+ "generated_at": "2026-12-20T10:55:59-05:00",
  "window": {
   "start": "2026-12-20",
   "end": "2027-01-10"
@@ -1534,7 +1534,7 @@
    },
    "id": "Orange|2025-CA-004768-O|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1573,7 +1573,7 @@
    },
    "id": "Orange|2025-CC-009799-O|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1608,7 +1608,7 @@
    },
    "id": "Orange|2026-CC-005232-O|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1647,7 +1647,7 @@
    },
    "id": "Polk|2023CA004265000000|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1686,7 +1686,7 @@
    },
    "id": "Polk|2023CA004947000000|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1725,7 +1725,7 @@
    },
    "id": "Polk|2023CA005296000000|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1764,7 +1764,7 @@
    },
    "id": "Polk|2024CA003487000000|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1797,7 +1797,7 @@
    },
    "id": "Polk|2024CA004043000000|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1836,7 +1836,7 @@
    },
    "id": "Polk|2025CA004449A000BA|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1875,7 +1875,7 @@
    },
    "id": "Polk|2025CA004609A000BA|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1914,7 +1914,7 @@
    },
    "id": "Polk|2026CA001346A000BA|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1953,7 +1953,7 @@
    },
    "id": "Polk|2026CA001490A000BA|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1986,7 +1986,7 @@
    },
    "id": "Polk|2026CA001659A000BA|2026-12-28",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2024,7 +2024,7 @@
    },
    "id": "Lake|2016CA000222|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2056,7 +2056,7 @@
    },
    "id": "Lake|2020CA000042|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2094,7 +2094,7 @@
    },
    "id": "Lake|2024CA000405|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2126,7 +2126,7 @@
    },
    "id": "Lake|2025CA001283|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2164,7 +2164,7 @@
    },
    "id": "Lake|2025CA001628|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2202,7 +2202,7 @@
    },
    "id": "Lake|2025CA002445|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2245,7 +2245,7 @@
    },
    "id": "Lake|2025CA002807|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2277,7 +2277,7 @@
    },
    "id": "Lake|2026CA000223|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2315,7 +2315,7 @@
    },
    "id": "Lake|2026CA000589|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2347,7 +2347,7 @@
    },
    "id": "Lake|2026CA000840|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2385,7 +2385,7 @@
    },
    "id": "Lake|2026CA000857|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2420,7 +2420,7 @@
    },
    "id": "Orange|2025-CA-004908-O (COUNT VIII)|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2455,7 +2455,7 @@
    },
    "id": "Orange|2025-CA-010055-O (Ct XII)|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2490,7 +2490,7 @@
    },
    "id": "Orange|2025-CA-011581-O (Ct IV)|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2529,7 +2529,7 @@
    },
    "id": "Orange|2025-CA-012602-O|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2564,7 +2564,7 @@
    },
    "id": "Orange|2025-CA-012771-O (Ct VII)|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2603,7 +2603,7 @@
    },
    "id": "Orange|2025-CC-002985-O|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2642,7 +2642,7 @@
    },
    "id": "Orange|2025-CC-023215-O|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2677,7 +2677,7 @@
    },
    "id": "Orange|2026-CA-002875-O|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2712,7 +2712,7 @@
    },
    "id": "Orange|2026-CA-003975-O|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2745,7 +2745,7 @@
    },
    "id": "Polk|2025CA002509A000BA|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2779,7 +2779,7 @@
    },
    "id": "Seminole|2025CA001104|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2818,7 +2818,7 @@
    },
    "id": "Seminole|2025CA001455|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2852,7 +2852,7 @@
    },
    "id": "Seminole|2025CA002981|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2891,7 +2891,7 @@
    },
    "id": "Seminole|2025CC004464|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2924,7 +2924,7 @@
    },
    "id": "Seminole|2025CC006380|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2963,7 +2963,7 @@
    },
    "id": "Seminole|2026CA000544|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3002,7 +3002,7 @@
    },
    "id": "Seminole|2026CA000900|2026-12-29",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3037,7 +3037,7 @@
    },
    "id": "Orange|2026-CA-005858-O (ct II,III,IV,V,VI,VII)|2026-12-30",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3072,7 +3072,7 @@
    },
    "id": "Orange|2026-CA-006635-O (ct I,II,III,IV,V, VI)|2026-12-30",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3107,7 +3107,7 @@
    },
    "id": "Orange|2026-CA-006838-O (COUNTS I, II, III, IV, V,)|2026-12-30",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3140,7 +3140,7 @@
    },
    "id": "Orange|2024-CA-002251-O|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3173,7 +3173,7 @@
    },
    "id": "Orange|2025-CA-004661-O|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3206,7 +3206,7 @@
    },
    "id": "Orange|2025-CA-012873-O|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3245,7 +3245,7 @@
    },
    "id": "Orange|2026-CC-003987-O|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3284,7 +3284,7 @@
    },
    "id": "Orange|2026-CC-012947-O|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3319,7 +3319,7 @@
    },
    "id": "Polk|2025CA004210A000BA|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3352,7 +3352,7 @@
    },
    "id": "Polk|2025CA004865A000BA|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3391,7 +3391,7 @@
    },
    "id": "Polk|2026CA001533A000BA|2027-01-04",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3429,7 +3429,7 @@
    },
    "id": "Lake|2018CA001452|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3467,7 +3467,7 @@
    },
    "id": "Lake|2025CA000551|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3505,7 +3505,7 @@
    },
    "id": "Lake|2025CA001329|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3548,7 +3548,7 @@
    },
    "id": "Lake|2025CA002377|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3586,7 +3586,7 @@
    },
    "id": "Lake|2025CA002580|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3618,7 +3618,7 @@
    },
    "id": "Lake|2026CA001442|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3656,7 +3656,7 @@
    },
    "id": "Lake|2026CC002177|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3694,7 +3694,7 @@
    },
    "id": "Lake|2026CC003211|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3737,7 +3737,7 @@
    },
    "id": "Lake|2026CC003244|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3776,7 +3776,7 @@
    },
    "id": "Orange|2015-CA-009186-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3815,7 +3815,7 @@
    },
    "id": "Orange|2023-CA-012162-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3854,7 +3854,7 @@
    },
    "id": "Orange|2023-CA-013451-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3893,7 +3893,7 @@
    },
    "id": "Orange|2024-CA-006090-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3932,7 +3932,7 @@
    },
    "id": "Orange|2024-CA-006852-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3971,7 +3971,7 @@
    },
    "id": "Orange|2024-CA-008471-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4010,7 +4010,7 @@
    },
    "id": "Orange|2025-CA-006125-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4043,7 +4043,7 @@
    },
    "id": "Orange|2025-CA-008819-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4078,7 +4078,7 @@
    },
    "id": "Orange|2025-CA-011064-O (COUNT IV)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4117,7 +4117,7 @@
    },
    "id": "Orange|2025-CA-011216-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4152,7 +4152,7 @@
    },
    "id": "Orange|2025-CA-012771-O (COUNT VI)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4187,7 +4187,7 @@
    },
    "id": "Orange|2026-CA-000213-O (ct I)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4222,7 +4222,7 @@
    },
    "id": "Orange|2026-CA-000213-O (ct II)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4257,7 +4257,7 @@
    },
    "id": "Orange|2026-CA-000213-O (ct IV)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4292,7 +4292,7 @@
    },
    "id": "Orange|2026-CA-000213-O (ct V)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4327,7 +4327,7 @@
    },
    "id": "Orange|2026-CA-000213-O (ct VI)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4360,7 +4360,7 @@
    },
    "id": "Orange|2026-CA-001878-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4399,7 +4399,7 @@
    },
    "id": "Orange|2026-CA-002806-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4438,7 +4438,7 @@
    },
    "id": "Orange|2026-CA-003248-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4477,7 +4477,7 @@
    },
    "id": "Orange|2026-CA-004056-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4512,7 +4512,7 @@
    },
    "id": "Orange|2026-CA-004174-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4551,7 +4551,7 @@
    },
    "id": "Orange|2026-CA-004487-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4586,7 +4586,7 @@
    },
    "id": "Orange|2026-CA-005180-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4621,7 +4621,7 @@
    },
    "id": "Orange|2026-CA-005792-O (ct II)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4656,7 +4656,7 @@
    },
    "id": "Orange|2026-CA-005792-O (ct V)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4691,7 +4691,7 @@
    },
    "id": "Orange|2026-CA-005792-O (ct VII)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4726,7 +4726,7 @@
    },
    "id": "Orange|2026-CA-005792-O (ct XI)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4761,7 +4761,7 @@
    },
    "id": "Orange|2026-CA-006088-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4796,7 +4796,7 @@
    },
    "id": "Orange|2026-CA-006298-O (ct I,II)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4831,7 +4831,7 @@
    },
    "id": "Orange|2026-CA-006592-O (ct III, IV)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4866,7 +4866,7 @@
    },
    "id": "Orange|2026-CA-006592-O (ct VII, VIII)|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4905,7 +4905,7 @@
    },
    "id": "Orange|2026-CA-006663-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4938,7 +4938,7 @@
    },
    "id": "Orange|2026-CA-009332-O|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4976,7 +4976,7 @@
    },
    "id": "Osceola|2023 CA 003399 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5014,7 +5014,7 @@
    },
    "id": "Osceola|2025 CA 000478 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5052,7 +5052,7 @@
    },
    "id": "Osceola|2025 CA 001097 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5090,7 +5090,7 @@
    },
    "id": "Osceola|2025 CA 001970 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5127,7 +5127,7 @@
    },
    "id": "Osceola|2025 CA 002709 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5164,7 +5164,7 @@
    },
    "id": "Osceola|2026 CA 000784 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5209,7 +5209,7 @@
    },
    "id": "Osceola|2026 CA 000894 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5246,7 +5246,7 @@
    },
    "id": "Osceola|2026 CA 002434 MF|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5281,7 +5281,7 @@
    },
    "id": "Polk|2023CA005411000000|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5316,7 +5316,7 @@
    },
    "id": "Polk|2024CA003546000000|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5351,7 +5351,7 @@
    },
    "id": "Polk|2024CA003853000000|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5386,7 +5386,7 @@
    },
    "id": "Polk|2025CA000946000000|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5421,7 +5421,7 @@
    },
    "id": "Polk|2025CA003164A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5456,7 +5456,7 @@
    },
    "id": "Polk|2025CA003386A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5491,7 +5491,7 @@
    },
    "id": "Polk|2025CA003722A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5526,7 +5526,7 @@
    },
    "id": "Polk|2025CA003869A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5561,7 +5561,7 @@
    },
    "id": "Polk|2025CA003945A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5596,7 +5596,7 @@
    },
    "id": "Polk|2025CA004144A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5631,7 +5631,7 @@
    },
    "id": "Polk|2025CA004416A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5666,7 +5666,7 @@
    },
    "id": "Polk|2025CA004561A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5701,7 +5701,7 @@
    },
    "id": "Polk|2025CA005043A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5736,7 +5736,7 @@
    },
    "id": "Polk|2025CA005446A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5771,7 +5771,7 @@
    },
    "id": "Polk|2026CA000422A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5806,7 +5806,7 @@
    },
    "id": "Polk|2026CA000683A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5841,7 +5841,7 @@
    },
    "id": "Polk|2026CA001094A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5876,7 +5876,7 @@
    },
    "id": "Polk|2026CA001293A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5911,7 +5911,7 @@
    },
    "id": "Polk|2026CA001761A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5946,7 +5946,7 @@
    },
    "id": "Polk|2026CA002111A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -5981,7 +5981,7 @@
    },
    "id": "Polk|2026CA002520A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6016,7 +6016,7 @@
    },
    "id": "Polk|2026CA002670A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6051,7 +6051,7 @@
    },
    "id": "Polk|2026CA003004A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6086,7 +6086,7 @@
    },
    "id": "Polk|2026CA003252A000BA|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6125,7 +6125,7 @@
    },
    "id": "Seminole|2023CA000220|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6164,7 +6164,7 @@
    },
    "id": "Seminole|2023CA001788|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6199,7 +6199,7 @@
    },
    "id": "Seminole|2024CA002291|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6238,7 +6238,7 @@
    },
    "id": "Seminole|2025CA002865|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6277,7 +6277,7 @@
    },
    "id": "Seminole|2026CA000240|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6316,7 +6316,7 @@
    },
    "id": "Seminole|2026CA000967|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6355,7 +6355,7 @@
    },
    "id": "Seminole|2026CA001180|2027-01-05",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6388,7 +6388,7 @@
    },
    "id": "Orange|2022-CA-002022-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6423,7 +6423,7 @@
    },
    "id": "Orange|2022-CC-014013-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6462,7 +6462,7 @@
    },
    "id": "Orange|2024-CA-000903-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6501,7 +6501,7 @@
    },
    "id": "Orange|2024-CA-005464-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6534,7 +6534,7 @@
    },
    "id": "Orange|2025-CA-003430-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6568,7 +6568,7 @@
    },
    "id": "Orange|2025-CA-007495-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6602,7 +6602,7 @@
    },
    "id": "Orange|2025-CA-009857-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6641,7 +6641,7 @@
    },
    "id": "Orange|2025-CA-010176-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6680,7 +6680,7 @@
    },
    "id": "Orange|2025-CA-011809-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6719,7 +6719,7 @@
    },
    "id": "Orange|2025-CC-025247-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6752,7 +6752,7 @@
    },
    "id": "Orange|2026-CA-001637-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6791,7 +6791,7 @@
    },
    "id": "Orange|2026-CA-002865-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6830,7 +6830,7 @@
    },
    "id": "Orange|2026-CA-003507-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6869,7 +6869,7 @@
    },
    "id": "Orange|2026-CA-004189-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6904,7 +6904,7 @@
    },
    "id": "Orange|2026-CA-004253-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6943,7 +6943,7 @@
    },
    "id": "Orange|2026-CA-004324-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6978,7 +6978,7 @@
    },
    "id": "Orange|2026-CA-005850-O (CT I, II, III, IV, V)|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7013,7 +7013,7 @@
    },
    "id": "Orange|2026-CA-006842-O (Cts I, II, III, IV, V, VI)|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7052,7 +7052,7 @@
    },
    "id": "Orange|2026-CC-000730-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7086,7 +7086,7 @@
    },
    "id": "Orange|2026-CC-009734-O|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7123,7 +7123,7 @@
    },
    "id": "Osceola|2018 CA 002678 MF|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7160,7 +7160,7 @@
    },
    "id": "Osceola|2025 CA 002646 MF|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7197,7 +7197,7 @@
    },
    "id": "Osceola|2026 CA 000244 MF|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7228,7 +7228,7 @@
    },
    "id": "Osceola|2026 CA 001288 MF|2027-01-06",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7267,7 +7267,7 @@
    },
    "id": "Orange|2025-CA-002497-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7306,7 +7306,7 @@
    },
    "id": "Orange|2025-CA-009942-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7345,7 +7345,7 @@
    },
    "id": "Orange|2025-CA-010238-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7380,7 +7380,7 @@
    },
    "id": "Orange|2025-CC-005271-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7419,7 +7419,7 @@
    },
    "id": "Orange|2025-CC-005271-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7458,7 +7458,7 @@
    },
    "id": "Orange|2026-CA-000233-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7497,7 +7497,7 @@
    },
    "id": "Orange|2026-CA-002691-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7532,7 +7532,7 @@
    },
    "id": "Orange|2026-CA-005850-O (all cts)|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7571,7 +7571,7 @@
    },
    "id": "Orange|2026-CA-013287-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7610,7 +7610,7 @@
    },
    "id": "Orange|2026-CC-005581-O|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7648,7 +7648,7 @@
    },
    "id": "Osceola|2024 CA 002557 MF|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7685,7 +7685,7 @@
    },
    "id": "Osceola|2025 CA 001499 MF|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7722,7 +7722,7 @@
    },
    "id": "Osceola|2026 CA 000013 MF|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7759,7 +7759,7 @@
    },
    "id": "Osceola|2026 CA 000919 MF|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7794,7 +7794,7 @@
    },
    "id": "Polk|2025CA001123A000BA|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7829,7 +7829,7 @@
    },
    "id": "Polk|2025CA004041A000BA|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7864,7 +7864,7 @@
    },
    "id": "Polk|2026CA001606A000BA|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7903,7 +7903,7 @@
    },
    "id": "Seminole|2025CA001595|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7936,7 +7936,7 @@
    },
    "id": "Seminole|2025CA002561|2027-01-07",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7975,7 +7975,7 @@
    },
    "id": "Orange|2025-CA-008193-O|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8010,7 +8010,7 @@
    },
    "id": "Polk|2017CA001901000000|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8045,7 +8045,7 @@
    },
    "id": "Polk|2024CA000607000000|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8080,7 +8080,7 @@
    },
    "id": "Polk|2024CA002181000000|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8115,7 +8115,7 @@
    },
    "id": "Polk|2025CA004261A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8150,7 +8150,7 @@
    },
    "id": "Polk|2025CA004609A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8185,7 +8185,7 @@
    },
    "id": "Polk|2025CA005213A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8220,7 +8220,7 @@
    },
    "id": "Polk|2025CA005258A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8255,7 +8255,7 @@
    },
    "id": "Polk|2025CA005342A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8290,7 +8290,7 @@
    },
    "id": "Polk|2025CA005452A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8325,7 +8325,7 @@
    },
    "id": "Polk|2025CA005527A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8360,7 +8360,7 @@
    },
    "id": "Polk|2025CC010067A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8395,7 +8395,7 @@
    },
    "id": "Polk|2026CA001172A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8430,7 +8430,7 @@
    },
    "id": "Polk|2026CA001476A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8465,7 +8465,7 @@
    },
    "id": "Polk|2026CA001916A000BA|2027-01-08",
    "first_seen": "2026-12-20",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   }
  ]
