@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T09:35:30-05:00",
+ "generated_at": "2026-12-20T09:37:31-05:00",
  "sales_generated_at": "2026-12-20T09:02:28-05:00",
  "roll_stats": {
   "Orange": {
@@ -520,8 +520,8 @@
    "city_zip": "WINTER HAVEN, 33880",
    "use_code": "001",
    "county_use_code": "00",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 8'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 231951.0,
    "homestead": false,
    "living_sqft": 2701.0,
@@ -548,7 +548,7 @@
     "closing": 7000.0,
     "max_bid": 55000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Polk|2026CA001247A000BA|2026-12-22",
@@ -602,8 +602,8 @@
    "city_zip": "AUBURNDALE, 33823",
    "use_code": "001",
    "county_use_code": "00",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 2'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 187462.0,
    "homestead": false,
    "living_sqft": 1916.0,
@@ -626,7 +626,7 @@
     "closing": 5600.0,
     "max_bid": 54000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Polk|2025CA003460A000BA|2026-12-23",
@@ -1050,8 +1050,8 @@
    "city_zip": "POINCIANA, 34759",
    "use_code": "001",
    "county_use_code": "00",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'VILLA'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 208480.0,
    "homestead": false,
    "living_sqft": 1966.0,
@@ -1074,7 +1074,7 @@
     "closing": 6300.0,
     "max_bid": 86000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Polk|2024CA004043000000|2026-12-28",
@@ -1430,7 +1430,7 @@
    "sale_date": "2026-12-29",
    "case_number": "2025-CA-004908-O (COUNT VIII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1439,7 +1439,7 @@
    "sale_date": "2026-12-29",
    "case_number": "2025-CA-010055-O (Ct XII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1448,7 +1448,7 @@
    "sale_date": "2026-12-29",
    "case_number": "2025-CA-011581-O (Ct IV)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1494,7 +1494,7 @@
    "sale_date": "2026-12-29",
    "case_number": "2025-CA-012771-O (Ct VII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1509,7 +1509,7 @@
    "use_code": "001",
    "county_use_code": "21",
    "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'VILLA'",
+   "type_reason": "single-family use code, legal description says 'villa' and lot is 4,786 sq ft",
    "just_value": 268900.0,
    "homestead": false,
    "living_sqft": 1824.0,
@@ -1576,15 +1576,8 @@
    "county": "Orange",
    "sale_date": "2026-12-29",
    "case_number": "2026-CA-002875-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "HOA/association",
-   "plaintiff_basis": "judgment only $11,913: estimated",
-   "mortgage_survives": true,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1592,15 +1585,8 @@
    "county": "Orange",
    "sale_date": "2026-12-29",
    "case_number": "2026-CA-003975-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "HOA/association",
-   "plaintiff_basis": "judgment only $22,080: estimated",
-   "mortgage_survives": true,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1913,7 +1899,7 @@
    "sale_date": "2026-12-30",
    "case_number": "2026-CA-005858-O (ct II,III,IV,V,VI,VII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1922,7 +1908,7 @@
    "sale_date": "2026-12-30",
    "case_number": "2026-CA-006635-O (ct I,II,III,IV,V, VI)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -1931,7 +1917,7 @@
    "sale_date": "2026-12-30",
    "case_number": "2026-CA-006838-O (COUNTS I, II, III, IV, V,)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2720,7 +2706,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2025-CA-011064-O (COUNT IV)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2766,7 +2752,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2025-CA-012771-O (COUNT VI)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2775,7 +2761,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-000213-O (ct I)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2784,7 +2770,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-000213-O (ct II)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2793,7 +2779,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-000213-O (ct IV)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2802,7 +2788,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-000213-O (ct V)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2811,7 +2797,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-000213-O (ct VI)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2825,8 +2811,8 @@
    "city_zip": "Orlando, 32818",
    "use_code": "001",
    "county_use_code": "03",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT TWO'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 245350.0,
    "homestead": false,
    "living_sqft": 1768.0,
@@ -2849,7 +2835,7 @@
     "closing": 7400.0,
     "max_bid": 97000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Orange|2026-CA-002806-O|2027-01-05",
@@ -2930,15 +2916,8 @@
    "county": "Orange",
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-004174-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "first mortgage",
-   "plaintiff_basis": "judgment size fits a purchase/refi loan: estimated",
-   "mortgage_survives": false,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2946,15 +2925,8 @@
    "county": "Orange",
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-005180-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "HOA/association",
-   "plaintiff_basis": "judgment only $18,031: estimated",
-   "mortgage_survives": true,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2963,7 +2935,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-005792-O (ct II)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2972,7 +2944,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-005792-O (ct V)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2981,7 +2953,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-005792-O (ct VII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2990,7 +2962,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-005792-O (ct XI)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -2998,15 +2970,8 @@
    "county": "Orange",
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-006088-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "HOA/association",
-   "plaintiff_basis": "judgment only $4,514: estimated",
-   "mortgage_survives": true,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -3015,7 +2980,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-006298-O (ct I,II)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -3024,7 +2989,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-006592-O (ct III, IV)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -3033,7 +2998,7 @@
    "sale_date": "2027-01-05",
    "case_number": "2026-CA-006592-O (ct VII, VIII)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -3696,8 +3661,8 @@
    "city_zip": "WINTER SPRINGS, 32708",
    "use_code": "001",
    "county_use_code": "00",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 4'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 423334.0,
    "homestead": true,
    "living_sqft": 1965.0,
@@ -3720,7 +3685,7 @@
     "closing": 12700.0,
     "max_bid": 210000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Seminole|2023CA001788|2027-01-05",
@@ -3786,8 +3751,8 @@
    "city_zip": "WINTER SPRINGS, 32708",
    "use_code": "001",
    "county_use_code": "00",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 4'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 477384.0,
    "homestead": true,
    "living_sqft": 2608.0,
@@ -3810,7 +3775,7 @@
     "closing": 14300.0,
     "max_bid": 224000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Seminole|2026CA000240|2027-01-05",
@@ -3969,15 +3934,8 @@
    "county": "Orange",
    "sale_date": "2027-01-06",
    "case_number": "2022-CC-014013-O",
-   "matched_by": "not found in tax roll",
-   "type": "unknown",
-   "type_reason": "not found in tax roll",
-   "value_source": "",
-   "plaintiff_type": "HOA/association",
-   "plaintiff_basis": "county-court case (under $50k claim), typical of HOA liens: estimated",
-   "mortgage_survives": true,
-   "occupancy_clue": "unknown",
-   "estimate": null,
+   "type": "timeshare",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -3991,8 +3949,8 @@
    "city_zip": "Orlando, 32818",
    "use_code": "001",
    "county_use_code": "03",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 6'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 242070.0,
    "homestead": false,
    "living_sqft": 1502.0,
@@ -4015,7 +3973,7 @@
     "closing": 7300.0,
     "max_bid": 104000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Orange|2024-CA-005464-O|2027-01-06",
@@ -4176,8 +4134,8 @@
    "city_zip": "Winter Garden, 34787",
    "use_code": "001",
    "county_use_code": "03",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 5'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 509530.0,
    "homestead": true,
    "living_sqft": 2853.0,
@@ -4295,8 +4253,8 @@
    "city_zip": "Orlando, 32807",
    "use_code": "001",
    "county_use_code": "03",
-   "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 2'",
+   "type": "house",
+   "type_reason": "single-family use code (01)",
    "just_value": 259370.0,
    "homestead": false,
    "living_sqft": 957.0,
@@ -4319,7 +4277,7 @@
     "closing": 7800.0,
     "max_bid": 136000.0
    },
-   "qualifies": "maybe"
+   "qualifies": true
   },
   {
    "id": "Orange|2026-CA-002865-O|2027-01-06",
@@ -4499,7 +4457,7 @@
    "sale_date": "2027-01-06",
    "case_number": "2026-CA-005850-O (CT I, II, III, IV, V)",
    "type": "timeshare",
-   "type_reason": "multi-count Orange case with no address (timeshare weeks)",
+   "type_reason": "Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)",
    "qualifies": false
   },
   {
@@ -4895,7 +4853,7 @@
    "use_code": "001",
    "county_use_code": "21",
    "type": "townhome?",
-   "type_reason": "single-family use code, but legal description says 'UNIT 1'",
+   "type_reason": "single-family use code, but lot is only 2,297 sq ft (typical of townhomes)",
    "just_value": 309650.0,
    "homestead": false,
    "living_sqft": 1762.0,
