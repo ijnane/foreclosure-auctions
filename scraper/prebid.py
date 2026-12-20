@@ -42,7 +42,8 @@ USE_CODES = {
     4: "condominium", 5: "cooperative", 6: "retirement home", 7: "misc. residential",
     8: "multi-family 2-9", 9: "residential common area",
 }
-ATTACHED_WORDS = re.compile(r"\b(TOWN\s*HOMES?|TOWN\s*HOUSES?|TWNHM?S?|TWN HSE|TOWNHOME|VILLAS?|DUPLEX|CONDO\w*|UNIT\s+\w+|BLDG)\b")
+ATTACHED_WORDS = re.compile(r"\b(TOWN\s*HOMES?|TOWN\s*HOUSES?|TWNHM?S?|TWN HSE|DUPLEX|CONDO\w*)\b")
+VILLA_WORDS = re.compile(r"\bVILLAS?\b")  # often attached villas, but also used in plain subdivision names
 TIMESHARE_CASE = re.compile(r"\(\s*(COUNT|CT|COUNTS)\b", re.I)
 SUFFIX_WORDS = {
     "ST", "STREET", "AVE", "AVENUE", "RD", "ROAD", "DR", "DRIVE", "LN", "LANE", "CT", "COURT", "CIR", "CIRCLE",
@@ -82,6 +83,8 @@ def classify(r: dict) -> tuple[str, str]:
     if code == 1:
         if ATTACHED_WORDS.search(legal):
             return "townhome?", f"single-family use code, but legal description says '{ATTACHED_WORDS.search(legal).group(0)}'"
+        if VILLA_WORDS.search(legal) and 0 < lot < 5000:
+            return "townhome?", f"single-family use code, legal description says 'villa' and lot is {int(lot):,} sq ft"
         if 0 < lot < 3500:
             return "townhome?", f"single-family use code, but lot is only {int(lot):,} sq ft (typical of townhomes)"
         if units > 1:
@@ -232,8 +235,8 @@ def screen(sales: list[dict], rolls: dict[str, Roll]) -> list[dict]:
         if s.get("status") != "Scheduled":
             continue
         item = {"id": s["id"], "county": s["county"], "sale_date": s["sale_date"], "case_number": s["case_number"]}
-        if s["county"] == "Orange" and not s.get("address") and TIMESHARE_CASE.search(s["case_number"]):
-            item.update(type="timeshare", type_reason="multi-count Orange case with no address (timeshare weeks)", qualifies=False)
+        if s["county"] == "Orange" and not s.get("address") and (TIMESHARE_CASE.search(s["case_number"]) or (s.get("judgment_amount") or 0) < 40_000):
+            item.update(type="timeshare", type_reason="Orange sale with no street address and a multi-count case or small judgment (timeshare weeks)", qualifies=False)
             out.append(item)
             continue
         roll = rolls.get(s["county"])
