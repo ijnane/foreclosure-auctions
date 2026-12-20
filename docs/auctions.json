@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T18:17:37-05:00",
+ "generated_at": "2026-12-19T19:44:51-05:00",
  "window": {
   "start": "2026-12-19",
   "end": "2026-12-26"
@@ -33,7 +33,19 @@
    "extra": {
     "auction_id": "1517574",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 15% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2024-CA-008178-O|2026-12-21",
    "first_seen": "2026-12-19",
@@ -60,7 +72,19 @@
    "extra": {
     "auction_id": "1525681",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 122% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CA-006106-O|2026-12-21",
    "first_seen": "2026-12-19",
@@ -85,7 +109,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1193401",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20707",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2020CA001954|2026-12-22",
    "first_seen": "2026-12-19",
@@ -109,7 +145,22 @@
    "case_url": "",
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20703",
-   "extra": {},
+   "extra": {
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
    "id": "Lake|2025CA002259|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
@@ -133,7 +184,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3896791",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20735",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2025CA002386|2026-12-22",
    "first_seen": "2026-12-19",
@@ -158,7 +221,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3853670",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20704",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA000018|2026-12-22",
    "first_seen": "2026-12-19",
@@ -182,7 +257,22 @@
    "case_url": "",
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20711",
-   "extra": {},
+   "extra": {
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
    "id": "Lake|2026CA000073|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
@@ -205,7 +295,22 @@
    "case_url": "",
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20732",
-   "extra": {},
+   "extra": {
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Owner appears to be deceased (heirs named). Title can be messier.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
    "id": "Lake|2026CA000243|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
@@ -229,7 +334,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3854468",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20706",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA000428|2026-12-22",
    "first_seen": "2026-12-19",
@@ -254,7 +371,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1804761",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20705",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA000443|2026-12-22",
    "first_seen": "2026-12-19",
@@ -278,7 +407,22 @@
    "case_url": "",
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20712",
-   "extra": {},
+   "extra": {
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
    "id": "Lake|2026CA000671|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
@@ -302,7 +446,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1768730",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20701",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA000732|2026-12-22",
    "first_seen": "2026-12-19",
@@ -327,7 +483,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2743824",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20702",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA001329|2026-12-22",
    "first_seen": "2026-12-19",
@@ -352,7 +520,19 @@
    "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3817293",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20731",
    "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser"
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
    },
    "id": "Lake|2026CA001352|2026-12-22",
    "first_seen": "2026-12-19",
@@ -379,7 +559,19 @@
    "extra": {
     "auction_id": "1526393",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 151% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2023-CA-012054-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -406,7 +598,13 @@
    "extra": {
     "auction_id": "1525973",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Received"
+    "proof_of_publication": "Received",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2024-CA-002293-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -433,7 +631,19 @@
    "extra": {
     "auction_id": "1530741",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Received"
+    "proof_of_publication": "Received",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 146% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2025-CA-006684-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -460,7 +670,19 @@
    "extra": {
     "auction_id": "1526658",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 136% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2025-CA-007108-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -487,7 +709,19 @@
    "extra": {
     "auction_id": "1527190",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 132% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2025-CA-008935-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -514,7 +748,19 @@
    "extra": {
     "auction_id": "1530594",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 46% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CA-000261-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -541,7 +787,19 @@
    "extra": {
     "auction_id": "1530627",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Received"
+    "proof_of_publication": "Received",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 146% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CA-005387-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -568,7 +826,19 @@
    "extra": {
     "auction_id": "1524956",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Received"
+    "proof_of_publication": "Received",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CA-005657-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -595,7 +865,19 @@
    "extra": {
     "auction_id": "1530719",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending"
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CC-008490-O|2026-12-22",
    "first_seen": "2026-12-19",
@@ -622,7 +904,19 @@
    "extra": {
     "auction_id": "1528813",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 110% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2019CA000976000000|2026-12-22",
    "first_seen": "2026-12-19",
@@ -649,7 +943,13 @@
    "extra": {
     "auction_id": "1529503",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2022CA003358000000|2026-12-22",
    "first_seen": "2026-12-19",
@@ -676,7 +976,19 @@
    "extra": {
     "auction_id": "1528816",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 159% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CA002603A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -703,7 +1015,19 @@
    "extra": {
     "auction_id": "1528817",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 319% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CA003879A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -730,7 +1054,19 @@
    "extra": {
     "auction_id": "1522684",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 119% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CA003931A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -757,7 +1093,19 @@
    "extra": {
     "auction_id": "1526733",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 217% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CA004532A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -784,7 +1132,19 @@
    "extra": {
     "auction_id": "1526556",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 131% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CA001247A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -811,7 +1171,13 @@
    "extra": {
     "auction_id": "1529019",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CA001605A000BA|2026-12-22",
    "first_seen": "2026-12-19",
@@ -838,7 +1204,19 @@
    "extra": {
     "auction_id": "1530898",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 106% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CA003460A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -865,7 +1243,19 @@
    "extra": {
     "auction_id": "1530904",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2025CC006817A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -892,7 +1282,13 @@
    "extra": {
     "auction_id": "1530439",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CA000937A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -919,7 +1315,19 @@
    "extra": {
     "auction_id": "1530906",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 106% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CA003924A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -946,7 +1354,19 @@
    "extra": {
     "auction_id": "1530907",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CC003357A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -973,7 +1393,19 @@
    "extra": {
     "auction_id": "1530908",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CC004207A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -1000,7 +1432,19 @@
    "extra": {
     "auction_id": "1532453",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CC004404A000BA|2026-12-23",
    "first_seen": "2026-12-19",
@@ -1027,7 +1471,19 @@
    "extra": {
     "auction_id": "1530909",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": ""
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
    },
    "id": "Polk|2026CC007444A000BA|2026-12-23",
    "first_seen": "2026-12-19",
