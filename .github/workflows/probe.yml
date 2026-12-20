@@ -1,0 +1,20 @@
+name: Probe Osceola parcel sources
+
+on:
+  push:
+    paths: [".github/workflows/probe.yml"]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: List DOR tax roll folders
+        shell: bash +e +o pipefail {0}
+        run: |
+          B="https://floridarevenue.com/property/dataportal/_api/web/GetFolderByServerRelativeUrl('/property/dataportal/Documents/PTO%20Data%20Portal/Tax%20Roll%20Data%20Files"
+          for sub in "" "/NAL"; do
+            echo "=== folders $sub"; curl -s --max-time 60 -H "Accept: application/json;odata=nometadata" "$B$sub')/Folders" | python3 -c "import sys,json; [print(f['Name'], f.get('ItemCount')) for f in json.load(sys.stdin)['value']]" || true
+          done
+          for y in 2026F 2026P 2025F; do
+            echo "=== files NAL/$y"; curl -s --max-time 60 -H "Accept: application/json;odata=nometadata" "$B/NAL/$y')/Files" | python3 -c "import sys,json; [print(f['Name'], f['Length'], f['ServerRelativeUrl']) for f in json.load(sys.stdin)['value'] if 'sceola' in f['Name']]" || true
+          done
