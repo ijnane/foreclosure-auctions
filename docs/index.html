@@ -45,6 +45,13 @@
   .chip { background: var(--chip); border-radius: 999px; padding: 2px 9px; font-size: 12px; }
   .chip.new { background: var(--new); color: #fff; }
   .chip.cancel { background: var(--cancel); color: #fff; }
+  .flags { grid-column: 1 / -1; margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; }
+  .flags li { padding: 2px 0 2px 18px; position: relative; }
+  .flags li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 7px; height: 7px; border-radius: 50%; background: var(--muted); }
+  .flags li.warn::before { background: #c98a12; }
+  .flags li.ok::before { background: var(--new); }
+  .flags em { color: var(--muted); font-style: normal; font-size: 12px; }
+  .missing { grid-column: 1 / -1; color: var(--muted); font-size: 12px; }
   a { color: var(--accent); text-decoration: none; }
   a:hover { text-decoration: underline; }
   .links { grid-column: 1 / -1; font-size: 13px; display: flex; gap: 14px; flex-wrap: wrap; }
@@ -67,6 +74,7 @@
     <option value="judgment_asc">Judgment, low to high</option>
   </select>
   <label class="chk"><input type="checkbox" id="showCancel"> Show canceled</label>
+  <label class="chk"><input type="checkbox" id="riskOnly"> Risk flags only</label>
 </div></div>
 <main id="list"><div class="empty">Loading…</div></main>
 
@@ -88,6 +96,7 @@ function render() {
   let rows = data.sales.filter(s =>
     (!county || s.county === county) &&
     (showCancel || !isCancel(s)) &&
+    (!$("riskOnly").checked || (s.extra?.flags || []).some(f => f.level === "warn")) &&
     (!q || [s.address, s.city_zip, s.case_number, s.plaintiff, s.defendant, s.parcel_id].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort").value;
@@ -132,25 +141,29 @@ function card(s) {
       ${addrNote(s)}
     </div>
     <div class="money">
-      ${s.judgment_amount != null ? `<b>${fmt$(s.judgment_amount)}</b><span class="meta">judgment</span>` : ""}
-      ${s.assessed_value != null ? `<div class="meta">${fmt$(s.assessed_value)} assessed</div>` : ""}
+      ${s.judgment_amount != null ? `<b>${fmt$(s.judgment_amount)}</b><span class="meta">final judgment</span>` : `<span class="meta">Judgment not published</span>`}
+      ${s.assessed_value != null ? `<div class="meta">${fmt$(s.assessed_value)} ${s.county === "Lake" ? "just value" : "assessed"}</div>` : ""}
     </div>
     <div class="chips">
       <span class="chip">${s.location === "Online" ? "Online sale" : "In person"}</span>
       ${s.is_new ? `<span class="chip new">New</span>` : ""}
       ${cancel ? `<span class="chip cancel">${esc(s.status)}</span>` : ""}
       ${s.status_changed && !cancel ? `<span class="chip">Status changed</span>` : ""}
+      ${(s.extra?.flags || []).some(f => f.level === "warn") ? `<span class="chip cancel">Risk flag</span>` : ""}
     </div>
+    ${(s.extra?.flags || []).length ? `<ul class="flags">${s.extra.flags.map(f => `<li class="${f.level}">${esc(f.text)} <em>${f.basis}</em></li>`).join("")}</ul>` : ""}
+    ${(s.extra?.missing || []).length ? `<div class="missing">Not available: ${s.extra.missing.map(esc).join(", ")}.</div>` : ""}
     <div class="links">
       ${s.source_url ? `<a href="${esc(s.source_url)}" target="_blank" rel="noopener">Auction listing</a>` : ""}
-      ${s.case_url ? `<a href="${esc(s.case_url)}" target="_blank" rel="noopener">Court record</a>` : ""}
+      ${s.case_url ? `<a href="${esc(s.case_url)}" target="_blank" rel="noopener">${s.county === "Orange" ? "Final judgment" : "Court records"}</a>` : ""}
+      ${s.extra?.records_search_url && s.extra.records_search_url !== s.case_url ? `<a href="${esc(s.extra.records_search_url)}" target="_blank" rel="noopener">Search liens and records</a>` : ""}
       ${s.parcel_url && s.parcel_id ? `<a href="${esc(s.parcel_url)}" target="_blank" rel="noopener">Property appraiser</a>` : ""}
       ${s.address ? `<a href="https://maps.google.com/?q=${encodeURIComponent(s.address + " " + s.city_zip)}" target="_blank" rel="noopener">Map</a>` : ""}
     </div>
   </div>`;
 }
 
-["q", "county", "sort", "showCancel"].forEach(id => $(id).addEventListener("input", render));
+["q", "county", "sort", "showCancel", "riskOnly"].forEach(id => $(id).addEventListener("input", render));
 
 fetch("auctions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   data = d;

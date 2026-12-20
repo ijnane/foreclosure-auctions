@@ -49,3 +49,21 @@ def test_owner_names():
     assert owner_query_names("THE UNKNOWN HEIRS OF JOHN A SMITH, DECEASED ET AL") == ["SMITH JOHN"]
     assert pick([{"PropertyAddress": "1 A ST", "Exemptions": ""}, {"PropertyAddress": "2 B ST", "Exemptions": "123"}])["PropertyAddress"] == "2 B ST"
     assert pick([{"Exemptions": "1"}, {"Exemptions": "2"}]) is None
+
+
+def test_flags():
+    from scraper.common import Sale
+    from scraper.flags import flags_for
+
+    hoa = Sale(county="Lake", sale_date=date(2026, 12, 22), case_number="1", plaintiff="REUNION RESORT & CLUB OF ORLANDO MASTER ASSOC", defendant="LOT 119 LLC")
+    f, missing = flags_for(hoa)
+    assert any("HOA" in x["text"] and x["basis"] == "confirmed" for x in f)
+    assert "judgment amount" in missing
+
+    bank = Sale(county="Lake", sale_date=date(2026, 12, 22), case_number="2", plaintiff="ROCKET MORTGAGE LLC", defendant="THE UNKNOWN HEIRS OF JOHN SMITH")
+    f, _ = flags_for(bank)
+    assert any("lender" in x["text"] for x in f) and any("deceased" in x["text"] for x in f)
+
+    small = Sale(county="Orange", sale_date=date(2026, 12, 22), case_number="3", judgment_amount=8000, assessed_value=300000)
+    f, _ = flags_for(small)
+    assert any(x["basis"] == "estimated" and "HOA" in x["text"] for x in f)

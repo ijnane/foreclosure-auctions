@@ -12,7 +12,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import addresses, lake, osceola, realforeclose
+from . import addresses, flags, lake, osceola, realforeclose
 from .common import Sale
 
 TZ = ZoneInfo("America/New_York")
@@ -39,6 +39,7 @@ def collect(today: date, days: int) -> tuple[list[Sale], dict[str, str]]:
         addresses.fill_lake(in_window)
     except Exception:
         log.exception("Lake address lookup failed")
+    flags.apply(in_window)
     return in_window, errors
 
 
