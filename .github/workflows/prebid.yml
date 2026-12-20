@@ -1,0 +1,41 @@
+name: Pre-bid screen
+
+# Runs the pre-bid screen on the current sale list without re-scraping.
+# The daily scrape also runs it; this one is for testing changes on a branch.
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/**"]
+    paths: ["scraper/prebid.py", "scraper/osceola_parcels.py", ".github/workflows/prebid.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Restore tax roll cache
+        uses: actions/cache@v4
+        with:
+          path: .cache/nal
+          key: nal-all-${{ github.run_id }}
+          restore-keys: |
+            nal-all-
+            nal-
+      - run: pip install -q -r requirements.txt
+      - name: Screen sales
+        run: python -m scraper.prebid --sales docs/auctions.json --out docs/prebid.json
+      - name: Save results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/prebid.json
+          git diff --cached --quiet || git commit -m "Update pre-bid screen $(TZ=America/New_York date +%F)"
+          git push
