@@ -25,7 +25,7 @@ API = SITE + "/property/dataportal/_api/web/GetFolderByServerRelativeUrl('{}')/{
 CACHE_DIR = Path(os.environ.get("NAL_CACHE_DIR", ".cache/nal"))
 
 
-def latest_file_url(session) -> tuple[str, str]:
+def latest_file_url(session, county: str = "Osceola") -> tuple[str, str]:
     headers = {"Accept": "application/json;odata=nometadata"}
     folders = get(session, API.format(quote(FOLDER), "Folders"), headers=headers).json()["value"]
     # Folder names look like 2026F (final) or 2026P (preliminary); prefer the newest final roll.
@@ -33,20 +33,21 @@ def latest_file_url(session) -> tuple[str, str]:
     for name in names:
         files = get(session, API.format(quote(f"{FOLDER}/{name}"), "Files"), headers=headers).json()["value"]
         for f in files:
-            if f["Name"].lower().startswith("osceola") and f["Name"].lower().endswith(".zip"):
+            if f["Name"].lower().startswith(county.lower()) and f["Name"].lower().endswith(".zip"):
                 return f["Name"], SITE + quote(f["ServerRelativeUrl"])
-    raise RuntimeError("No Osceola NAL file found")
+    raise RuntimeError(f"No {county} NAL file found")
 
 
-def load_zip() -> bytes:
+def load_zip(county: str = "Osceola") -> bytes:
+    """Download (or reuse the cached copy of) the newest tax roll file for one county."""
     session = new_session()
-    name, url = latest_file_url(session)
+    name, url = latest_file_url(session, county)
     cached = CACHE_DIR / name
     if cached.exists():
         return cached.read_bytes()
     data = get(session, url).content
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
-    for old in CACHE_DIR.glob("*.zip"):
+    for old in CACHE_DIR.glob(f"{county}*.zip"):
         old.unlink()
     cached.write_bytes(data)
     log.info("Downloaded %s (%d bytes)", name, len(data))

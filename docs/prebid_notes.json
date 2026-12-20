@@ -1,0 +1,157 @@
+{
+ "about": "Hand-checked pre-bid notes (Zillow, tax collector, court dockets). Values here override the tax-roll estimate on the dashboard.",
+ "notes": {
+  "Seminole|2025CA001104|2026-12-29": {
+   "note": "Lender Newrez/Shellpoint (Zillow loan record). Owner is an estate (tax bill to personal rep), homestead dropped 2025, so likely vacant. 2025 taxes paid 11/30/2026. Zillow shows 5.71-acre lot with an extra parcel: confirm what the judgment covers.",
+   "checked": "2026-12-20",
+   "value": 285600,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 150000.0,
+   "plaintiff_type": "first mortgage"
+  },
+  "Polk|2026CA001533A000BA|2027-01-04": {
+   "note": "Foreclosing lender is Harvey Schonbrun, a private lender (Zillow). Bought 2012 for $115k. If this is a 2nd mortgage, a bank 1st survives: check official records. Homestead dropped 2025. Pool, HOA $21/mo.",
+   "checked": "2026-12-20",
+   "value": 389400,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 191000.0,
+   "plaintiff_type": "private lender"
+  },
+  "Orange|2025-CA-004661-O|2027-01-04": {
+   "note": "Lender not shown. Homestead, owner-occupied; 2025 taxes paid 11/27/2026 with discount (escrow, so an active mortgage servicer). Judgment $129k vs $423k value: confirm this is the 1st mortgage, not a 2nd.",
+   "checked": "2026-12-20",
+   "value": 423000,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 231000.0
+  },
+  "Polk|2024CA004043000000|2026-12-28": {
+   "note": "Owner since 1995, homestead. $38k judgment, plaintiff not shown: could be a 2nd mortgage, reverse mortgage or Poinciana association. Check records.",
+   "checked": "2026-12-20",
+   "value": 211400,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 95000.0
+  },
+  "Orange|2025-CA-006125-O|2027-01-05": {
+   "note": "Homestead, owner-occupied. Lender not shown. Thin spread.",
+   "checked": "2026-12-20",
+   "value": 283000,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 157000.0
+  },
+  "Orange|2026-CA-003507-O|2027-01-06": {
+   "note": "Listed for sale on Zillow at $337,500 (price cut 12/10); homestead dropped 2025. A sale or payoff may cancel the auction.",
+   "checked": "2026-12-20",
+   "value": 337000,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 181000.0
+  },
+  "Polk|2025CA004449A000BA|2026-12-28": {
+   "note": "Sale already postponed from 9/28/2026. Homestead. Thin or negative spread.",
+   "checked": "2026-12-20",
+   "value": 210400,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 90000.0
+  },
+  "Seminole|2025CA002561|2027-01-07": {
+   "note": "Off market, HOA. Negative spread at 70% rule.",
+   "checked": "2026-12-20",
+   "value": 340200,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 169000.0
+  },
+  "Orange|2026-CA-013287-O|2027-01-07": {
+   "note": "Zillow says Townhouse: excluded.",
+   "checked": "2026-12-20",
+   "qualifies": false
+  },
+  "Lake|2026CA000732|2026-12-22": {
+   "note": "Zillow shows $386,554 unpaid balance: underwater.",
+   "checked": "2026-12-20",
+   "value": 319500,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 175000.0,
+   "owed": 386554
+  },
+  "Osceola|2018 CA 002678 MF|2027-01-06": {
+   "note": "Osceola court case type is 'foreclosure $250,001 and up' on a ~$304k house: little or no equity.",
+   "checked": "2026-12-20",
+   "value": 303600,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 160000.0
+  },
+  "Osceola|2025 CA 002646 MF|2027-01-06": {
+   "note": "Osceola court case type is 'foreclosure $250,001 and up' on a ~$271k house: no equity.",
+   "checked": "2026-12-20",
+   "value": 271300,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 137000.0
+  },
+  "Osceola|2026 CA 000013 MF|2027-01-07": {
+   "note": "Zestimate $552k, over the $500k limit.",
+   "checked": "2026-12-20",
+   "value": 552500,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 286000.0,
+   "qualifies": false
+  },
+  "Lake|2026CA001329|2026-12-22": {
+   "note": "Judgment not published (Lake). Zillow shows no foreclosure record; address matched by owner name, so confirm.",
+   "checked": "2026-12-20",
+   "value": 236700,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 117000.0
+  },
+  "Lake|2016CA000222|2026-12-29": {
+   "note": "Judgment not published (Lake); 2016 case, so the debt has grown for years. Address matched by owner name.",
+   "checked": "2026-12-20",
+   "value": 385000,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 209000.0
+  },
+  "Lake|2018CA001452|2027-01-05": {
+   "note": "Judgment not published (Lake); 2018 case. Address matched by owner name.",
+   "checked": "2026-12-20",
+   "value": 301600,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 150000.0
+  },
+  "Lake|2025CA002377|2027-01-05": {
+   "note": "Judgment not published (Lake). Owner deceased (heirs case); home appears listed for sale.",
+   "checked": "2026-12-20",
+   "value": 298600,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 146000.0
+  },
+  "Lake|2026CA001442|2027-01-05": {
+   "note": "Judgment not published (Lake). Plaintiff Harvey Schonbrun, a private lender: may be a 2nd mortgage.",
+   "checked": "2026-12-20",
+   "value": 380400,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 193000.0,
+   "plaintiff_type": "private lender"
+  },
+  "Lake|2026CA000443|2026-12-22": {
+   "note": "Judgment not published (Lake).",
+   "checked": "2026-12-20",
+   "value": 143000,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 62000.0
+  },
+  "Osceola|2025 CA 002709 MF|2027-01-05": {
+   "note": "Judgment not published; Deutsche Bank trust (1st mortgage). Previously set for 11/19/2026.",
+   "checked": "2026-12-20",
+   "value": 319200,
+   "value_source": "Zestimate 12/20",
+   "max_bid": 168000.0
+  },
+  "Osceola|2026 CA 002434 MF|2027-01-05": {
+   "note": "Checked in an earlier thread: bank 1st mortgage (Bank of New York Mellon), final judgment $116,224. Not homestead; owner mails here.",
+   "checked": "2026-12-20",
+   "value": 351500,
+   "value_source": "Zestimate 12/20",
+   "owed": 116224,
+   "plaintiff_type": "first mortgage",
+   "max_bid": 172000.0
+  }
+ }
+}

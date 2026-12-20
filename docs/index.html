@@ -56,6 +56,11 @@
   a:hover { text-decoration: underline; }
   .links { grid-column: 1 / -1; font-size: 13px; display: flex; gap: 14px; flex-wrap: wrap; }
   .empty { color: var(--muted); padding: 40px 0; text-align: center; }
+  .pb { grid-column: 1 / -1; border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; font-size: 13px;
+        display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 2px 12px; }
+  .pb div span { color: var(--muted); }
+  .pb .note { grid-column: 1 / -1; }
+  .chip.good { background: var(--new); color: #fff; }
 </style>
 </head>
 <body>
@@ -80,6 +85,7 @@
   </select>
   <label class="chk"><input type="checkbox" id="showCancel"> Show canceled</label>
   <label class="chk"><input type="checkbox" id="riskOnly"> Risk flags only</label>
+  <label class="chk"><input type="checkbox" id="prebidOnly"> Pre-bid: houses under $500k</label>
 </div></div>
 <main id="list"><div class="empty">Loading…</div></main>
 
@@ -90,6 +96,13 @@ const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": 
 const isCancel = s => !/^scheduled$/i.test(s.status || "");
 const dayLabel = iso => new Date(iso + "T12:00:00").toLocaleDateString("en-US", { weekday: "long", month: "short", day: "numeric" });
 let data = { sales: [], window: {} };
+let prebid = {}, notes = {};
+// Spread = rough max bid minus final judgment (what the lender will likely bid up to).
+// HOA sales leave the mortgage in place, so the spread is unknown there.
+const spread = s => { const p = prebid[s.id], n = notes[s.id] || {};
+  if ((n.plaintiff_type || p?.plaintiff_type) === "HOA/association") return null;
+  const mb = n.max_bid ?? p?.estimate?.max_bid;
+  const owed = n.owed ?? s.judgment_amount; return mb != null && owed != null ? mb - owed : null; };
 const addDays = (iso, n) => { const d = new Date(iso + "T12:00:00"); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); };
 
 const $ = id => document.getElementById(id);
@@ -105,10 +118,12 @@ function render() {
     (!county || s.county === county) &&
     (showCancel || !isCancel(s)) &&
     (!$("riskOnly").checked || (s.extra?.flags || []).some(f => f.level === "warn")) &&
+    (!$("prebidOnly").checked || ((prebid[s.id]?.qualifies === true || prebid[s.id]?.qualifies === "maybe") && notes[s.id]?.qualifies !== false)) &&
     (!q || [s.address, s.city_zip, s.case_number, s.plaintiff, s.defendant, s.parcel_id].join(" ").toLowerCase().includes(q)));
 
   const sort = $("sort").value;
-  if (sort === "judgment") rows.sort((a, b) => (b.judgment_amount ?? -1) - (a.judgment_amount ?? -1));
+  if ($("prebidOnly").checked && sort === "date") rows.sort((a, b) => (spread(b) ?? -1e9) - (spread(a) ?? -1e9));
+  else if (sort === "judgment") rows.sort((a, b) => (b.judgment_amount ?? -1) - (a.judgment_amount ?? -1));
   else if (sort === "judgment_asc") rows.sort((a, b) => (a.judgment_amount ?? 1e15) - (b.judgment_amount ?? 1e15));
 
   // County tiles count active (not canceled) sales.
@@ -122,7 +137,7 @@ function render() {
 
   if (!rows.length) { $("list").innerHTML = `<div class="empty">No sales match.</div>`; return; }
 
-  const groups = sort === "date" ? Object.entries(rows.reduce((g, s) => ((g[s.sale_date] ||= []).push(s), g), {})) : [["", rows]];
+  const groups = sort === "date" && !$("prebidOnly").checked ? Object.entries(rows.reduce((g, s) => ((g[s.sale_date] ||= []).push(s), g), {})) : [["", rows]];
   $("list").innerHTML = groups.map(([day, list]) => `
     ${day ? `<div class="day">${dayLabel(day)} <small>${list.length} sale${list.length > 1 ? "s" : ""}</small></div>` : ""}
     ${list.map(card).join("")}`).join("");
@@ -141,6 +156,22 @@ function addrNote(s) {
   if (s.address) return "";
   if (x.address_candidates?.length) return `<div class="meta">Possible addresses: ${x.address_candidates.map(esc).join("; ")}</div>`;
   return `<div class="meta">Address not published by the county.</div>`;
+}
+
+function prebidBlock(s) {
+  const p = prebid[s.id], n = notes[s.id];
+  if (!p || p.type === "timeshare") return "";
+  const e = p.estimate || {}, sp = spread(s);
+  const val = n?.value ?? p.just_value;
+  return `<div class="pb">
+    <div><span>Type</span> ${esc(p.type)}${p.type !== "house" ? ` <em class="meta">(${esc(p.type_reason || "")})</em>` : ""}</div>
+    <div><span>Value</span> ${fmt$(val)} <em class="meta">${n?.value ? esc(n.value_source || "Zestimate") : "tax roll"}</em></div>
+    <div><span>Foreclosing</span> ${esc(n?.plaintiff_type || p.plaintiff_type)}${(n?.plaintiff_type || p.plaintiff_type) === "HOA/association" ? " (mortgage survives)" : ""}</div>
+    <div><span>Occupancy</span> ${p.homestead ? "homestead" : "no homestead"}${p.owner_mail_is_property ? ", owner mails here" : ""}</div>
+    <div><span>Rough max bid</span> ${fmt$(n?.max_bid ?? e.max_bid)}</div>
+    <div><span>Spread vs owed</span> ${sp == null ? ((n?.plaintiff_type || p.plaintiff_type) === "HOA/association" ? "unknown: mortgage balance survives" : "unknown") : `<b style="color:${sp > 0 ? "var(--new)" : "var(--cancel)"}">${fmt$(sp)}</b>`}</div>
+    ${n?.note ? `<div class="note">${esc(n.note)}</div>` : ""}
+  </div>`;
 }
 
 function card(s) {
@@ -167,6 +198,7 @@ function card(s) {
       ${(s.extra?.flags || []).some(f => f.level === "warn") ? `<span class="chip cancel">Risk flag</span>` : ""}
     </div>
     ${(s.extra?.flags || []).length ? `<ul class="flags">${s.extra.flags.map(f => `<li class="${f.level}">${esc(f.text)} <em>${f.basis}</em></li>`).join("")}</ul>` : ""}
+    ${prebidBlock(s)}
     ${(s.extra?.missing || []).length ? `<div class="missing">Not available: ${s.extra.missing.map(esc).join(", ")}.</div>` : ""}
     <div class="links">
       ${s.source_url ? `<a href="${esc(s.source_url)}" target="_blank" rel="noopener">Auction listing</a>` : ""}
@@ -179,8 +211,15 @@ function card(s) {
   </div>`;
 }
 
-["q", "range", "county", "sort", "showCancel", "riskOnly"].forEach(id => $(id).addEventListener("input", render));
+["q", "range", "county", "sort", "showCancel", "riskOnly", "prebidOnly"].forEach(id => $(id).addEventListener("input", render));
 
+// Pre-bid screen (daily) and hand-checked notes; both optional.
+const optional = f => fetch(f, { cache: "no-store" }).then(r => r.ok ? r.json() : null).catch(() => null);
+Promise.all([optional("prebid.json"), optional("prebid_notes.json")]).then(([p, n]) => {
+  (p?.items || []).forEach(i => prebid[i.id] = i);
+  Object.assign(notes, n?.notes || {});
+  if (data.sales.length) render();
+});
 fetch("auctions.json", { cache: "no-store" }).then(r => r.json()).then(d => {
   data = d;
   const when = new Date(d.generated_at).toLocaleString("en-US", { dateStyle: "medium", timeStyle: "short", timeZone: "America/New_York" });
