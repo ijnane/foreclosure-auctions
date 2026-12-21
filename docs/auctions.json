@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-20T10:55:59-05:00",
+ "generated_at": "2026-12-21T15:01:41-05:00",
  "window": {
-  "start": "2026-12-20",
-  "end": "2027-01-10"
+  "start": "2026-12-21",
+  "end": "2027-01-11"
  },
  "counts": {
-  "Orange": 95,
+  "Orange": 97,
   "Osceola": 16,
   "Lake": 32,
-  "Polk": 71,
+  "Polk": 80,
   "Seminole": 16
  },
  "errors": {},
@@ -100,15 +100,16 @@
    "status": "Canceled Per Judge",
    "plaintiff": "US BANK TRUST NATIONAL ASSOCIATION",
    "defendant": "JERRY HIMES ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "1302 E CROOKED LAKE DR",
+   "city_zip": "EUSTIS, 32726",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 330189.0,
+   "parcel_id": "131926100000002700",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1193401",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20707",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -118,8 +119,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -176,15 +175,16 @@
    "status": "Canceled Order",
    "plaintiff": "CROSSCOUNTRY MORTGAGE LLC",
    "defendant": "ZACHARY CUENCA AKA ZACHARY THOMAS CUENCA ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "471 KESTREL DR",
+   "city_zip": "GROVELAND, 34736",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 279595.0,
+   "parcel_id": "092225003000021600",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3896791",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20735",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -194,8 +194,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -214,15 +212,16 @@
    "status": "Scheduled",
    "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
    "defendant": "DANIEL ELIAS MARTINEZ ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "13307 MONET CT",
+   "city_zip": "CLERMONT, 34711",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 285173.0,
+   "parcel_id": "252226130000E00802",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3853670",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20704",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -232,8 +231,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -287,7 +284,7 @@
    "case_number": "2026CA000243",
    "sale_time": "11:00 AM",
    "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
+   "status": "Canceled Other",
    "plaintiff": "MUSTIQUE HOLDINGS LLC",
    "defendant": "THE UNKNOWN HEIRS DEVISEES GRANTEES ASSIGNEES LIEN...",
    "address": "",
@@ -317,7 +314,7 @@
    "id": "Lake|2026CA000243|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Lake",
@@ -328,15 +325,16 @@
    "status": "Scheduled",
    "plaintiff": "PNC BANK NATIONAL ASSOCIATION",
    "defendant": "JENNIFER L JULSON ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "11209 SIPE LN",
+   "city_zip": "HOWEY IN THE HILLS, 34737",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 693581.0,
+   "parcel_id": "352025013000001002",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3854468",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20706",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -346,8 +344,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -366,15 +362,16 @@
    "status": "Scheduled",
    "plaintiff": "CMG MORTGAGE INC",
    "defendant": "ERICH FELDER STOKES ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "306 LEE ST",
+   "city_zip": "LEESBURG, 34748",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 72535.0,
+   "parcel_id": "261924390004400103",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1804761",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20705",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -384,8 +381,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -442,15 +437,16 @@
    "status": "Scheduled",
    "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
    "defendant": "PATRICIA M COMBS ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "11113 PINE RIDGE RD",
+   "city_zip": "LEESBURG, 34788",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 254207.0,
+   "parcel_id": "241925030000C00300",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1768730",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20701",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -460,8 +456,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -477,18 +471,19 @@
    "case_number": "2026CA001329",
    "sale_time": "11:00 AM",
    "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
+   "status": "Canceled Notice of Bankruptcy",
    "plaintiff": "PLANET HOME LENDING LLC",
    "defendant": "MARISA MUNIZ ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "13 KRISTIN LN",
+   "city_zip": "EUSTIS, 32726",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 191380.0,
+   "parcel_id": "331826005000001700",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2743824",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20702",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -498,8 +493,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -507,7 +500,7 @@
    "id": "Lake|2026CA001329|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Lake",
@@ -518,15 +511,16 @@
    "status": "Canceled Order",
    "plaintiff": "GROVES AT BAYTREE HOMEOWNERS ASSOCIATION INC",
    "defendant": "MONA Z YOUNG",
-   "address": "",
-   "city_zip": "",
+   "address": "4531 TREASURE CAY RD",
+   "city_zip": "TAVARES, 32778",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 268144.0,
+   "parcel_id": "251925018100010900",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3817293",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20731",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -536,8 +530,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -859,7 +851,7 @@
    "case_number": "2026-CC-008490-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "16258 OLD ASH LOOP",
@@ -890,7 +882,7 @@
    "id": "Orange|2026-CC-008490-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1806,7 +1798,7 @@
    "case_number": "2025CA004449A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "1738 TERRY CIR NE",
@@ -1837,7 +1829,7 @@
    "id": "Polk|2025CA004449A000BA|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1998,15 +1990,16 @@
    "status": "Scheduled",
    "plaintiff": "JPMORGAN CHASE BANK",
    "defendant": "NDEYE DIAO ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "1052 OSPREY COVE CIR",
+   "city_zip": "GROVELAND, 34736",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 359605.0,
+   "parcel_id": "182225160000002100",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3835964",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20716",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -2016,8 +2009,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2068,15 +2059,16 @@
    "status": "Canceled Plaintiff's Request",
    "plaintiff": "WELLS FARGO BANK NA",
    "defendant": "BRITTANY JOHANSEN ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "241 W MCCLENDON ST",
+   "city_zip": "LADY LAKE, 32159",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 112832.0,
+   "parcel_id": "201824000100002700",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2700378",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20717",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -2086,8 +2078,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2106,20 +2096,19 @@
    "status": "Scheduled",
    "plaintiff": "GROUNDFLOOR PROPERTIES GA LLC",
    "defendant": "EVALI GROUP INVESTMENTS LLC ET AL",
-   "address": "",
+   "address": "1121 LUCAS ST",
    "city_zip": "",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 58752.0,
+   "parcel_id": "271924220000A00901",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3258801",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20734",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2138,15 +2127,16 @@
    "status": "Canceled Notice of Bankruptcy",
    "plaintiff": "QUAIL VALLEY LOT OWNERS ASSOCIATION INC",
    "defendant": "BARBARA HAYDEN ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "431 TRADE WIND DR",
+   "city_zip": "MINNEOLA, 34715",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 258978.0,
+   "parcel_id": "072226170500013300",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3811326",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20608",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -2156,8 +2146,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2176,15 +2164,16 @@
    "status": "Scheduled",
    "plaintiff": "WELLS FARGO BANK NA",
    "defendant": "STEPHEN A VARY ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "37711 COUNTY ROAD 439",
+   "city_zip": "EUSTIS, 32736",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 565973.0,
+   "parcel_id": "271827010000000100",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2692146",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20609",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -2194,8 +2183,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2266,6 +2253,10 @@
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20718",
    "extra": {
+    "address_candidates": [
+     "993 EVEREST ST CLERMONT, 34711 (QUINONES RICARDO & LUCILA)",
+     "1706 LITTLELEAF BOXWOOD LOOP MASCOTTE, 34753 (QUINONES RICARDO)"
+    ],
     "flags": [],
     "missing": [
      "judgment amount",
@@ -2289,15 +2280,16 @@
    "status": "Scheduled",
    "plaintiff": "CROSSCOUNTRY MORTGAGE LLC",
    "defendant": "CHRISTOPHER GARRY ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "2488 BEGONIA ST",
+   "city_zip": "MASCOTTE, 34753",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 292855.0,
+   "parcel_id": "102224001400032100",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3917883",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20715",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -2307,8 +2299,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2327,20 +2317,19 @@
    "status": "Canceled Notice of Bankruptcy",
    "plaintiff": "HARVEY MARC BERNFELD",
    "defendant": "EDITH SPANGLER SWANSON ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "627 CENTER ST",
+   "city_zip": "MOUNT DORA, 32757",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 102589.0,
+   "parcel_id": "331927010000300500",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3522478",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20657",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -2368,6 +2357,13 @@
    "parcel_url": "",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20653",
    "extra": {
+    "address_candidates": [
+     "1205 DORA AVE TAVARES, 32778 (RAMIREZ JOSE & ROSE)",
+     "917 OAK DR (RAMIREZ JOSE L)",
+     "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)",
+     "1014 PARK CENTRAL CIR GROVELAND, 34736 (RAMIREZ JOSE A & JENNY N IBARRA)",
+     "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)"
+    ],
     "flags": [
      {
       "level": "info",
@@ -2788,7 +2784,7 @@
    "case_number": "2025CA001455",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "615 CAMBRIDGE CT",
@@ -2819,7 +2815,7 @@
    "id": "Seminole|2025CA001455|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Seminole",
@@ -2827,7 +2823,7 @@
    "case_number": "2025CA002981",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "2850 WACCASSA ST",
@@ -2853,7 +2849,7 @@
    "id": "Seminole|2025CA002981|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Seminole",
@@ -3149,7 +3145,7 @@
    "case_number": "2025-CA-004661-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "4112 FIREWATER CT",
@@ -3174,7 +3170,7 @@
    "id": "Orange|2025-CA-004661-O|2027-01-04",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -3403,15 +3399,16 @@
    "status": "Scheduled",
    "plaintiff": "JPMC SPECIALTY MORTGAGE LLC FKA WM SPECIALTY MORTGAGE LLC",
    "defendant": "ARTURO BOWEN ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "1076 BLUEGRASS DR",
+   "city_zip": "GROVELAND, 34736",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 276805.0,
+   "parcel_id": "132224120000007100",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3833745",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20729",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -3421,8 +3418,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3479,15 +3474,16 @@
    "status": "Scheduled",
    "plaintiff": "THE PLANTATION AT LEESBURG HOMEOWNERS ASSOCIATION INC",
    "defendant": "EDISON J URRUTIA ROMERO ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "25119 CRANES ROOST CIR",
+   "city_zip": "LEESBURG, 34748",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 195660.0,
+   "parcel_id": "252024023200011400",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3776020",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20723",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -3497,8 +3493,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3517,15 +3511,16 @@
    "status": "Scheduled",
    "plaintiff": "THIRD FEDERALSAVINGS AND LOAN ASSOCIATION OF CLEVELAND",
    "defendant": "UNKNOWN HEIRS OF GARY E SCHWARTZ ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "5013 HARBOR HEIGHTS",
+   "city_zip": "LADY LAKE, 32159",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 343971.0,
+   "parcel_id": "131824052000A00300",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3790659",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20724",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -3540,8 +3535,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3560,15 +3553,16 @@
    "status": "Canceled Plaintiff's Request",
    "plaintiff": "FREEDOM MORTGAGE CORPORATION",
    "defendant": "TAYLOR M PARKER ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "19452 E UMATILLA BLVD",
+   "city_zip": "UMATILLA, 32784",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 243067.0,
+   "parcel_id": "081827010004600100",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1228051",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20733",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "info",
@@ -3578,8 +3572,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3598,20 +3590,19 @@
    "status": "Scheduled",
    "plaintiff": "HARVEY SCHONBRUN",
    "defendant": "LAURA A MARGAITIS ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "15907 BAY VISTA DR",
+   "city_zip": "CLERMONT, 34714",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 344735.0,
+   "parcel_id": "222426230500025300",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3787678",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20725",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3630,15 +3621,16 @@
    "status": "Scheduled",
    "plaintiff": "ARROWHEAD ESTATES HOMEOWNERS ASSOCIATION INC",
    "defendant": "KENTON COLIN PARKER ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "14624 WISHING WIND WAY",
+   "city_zip": "CLERMONT, 34711",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 356038.0,
+   "parcel_id": "232226011000010000",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3784605",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20727",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -3648,8 +3640,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3668,15 +3658,16 @@
    "status": "Canceled Plaintiff's Request",
    "plaintiff": "SEASONS AT SPRING CREEK HOMEOWNERS ASSOCIATION INC",
    "defendant": "TASHA LASHAY WILCHER ET AL",
-   "address": "",
-   "city_zip": "",
+   "address": "5344 MEADOW SONG DR",
+   "city_zip": "OKAHUMPKA, 34762",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 343642.0,
+   "parcel_id": "132024001100005600",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3928073",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20726",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -3686,8 +3677,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3706,15 +3695,16 @@
    "status": "Scheduled",
    "plaintiff": "WOODRIDGE PHASE II HOMEOWNERS ASSOCIATION INC",
    "defendant": "ESTATE OF ANA ROSU",
-   "address": "",
-   "city_zip": "",
+   "address": "17027 WOODCREST WAY",
+   "city_zip": "CLERMONT, 34714",
    "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
+   "assessed_value": 253717.0,
+   "parcel_id": "262426240500008200",
    "case_url": "",
-   "parcel_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3741030",
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20728",
    "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
     "flags": [
      {
       "level": "warn",
@@ -3729,8 +3719,6 @@
     ],
     "missing": [
      "judgment amount",
-     "assessed value",
-     "address",
      "case link",
      "liens (code enforcement, taxes) not checked"
     ]
@@ -3980,7 +3968,7 @@
    "case_number": "2025-CA-006125-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "7828 CHEDISTON CIR",
@@ -4011,7 +3999,7 @@
    "id": "Orange|2025-CA-006125-O|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -4587,6 +4575,41 @@
    "id": "Orange|2026-CA-005180-O|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-05",
+   "case_number": "2026-CA-005323-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
+   "extra": {
+    "auction_id": "1535013",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-005323-O|2027-01-05",
+   "first_seen": "2026-12-21",
+   "is_new": true,
    "status_changed": false
   },
   {
@@ -5293,23 +5316,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "2973 MORRIS DR",
+   "city_zip": "BARTOW, FL- 33830",
+   "judgment_amount": 72419.01,
+   "assessed_value": 149586.0,
+   "parcel_id": "252927362310001100",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=252927362310001100",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1528814",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 48% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5398,23 +5425,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "322 BRIARBROOK LN",
+   "city_zip": "HAINES CITY, FL- 33844",
+   "judgment_amount": 321391.4,
+   "assessed_value": 273732.0,
+   "parcel_id": "272733810524002720",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272733810524002720",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1529014",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 117% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5433,23 +5464,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "404 SHORT DR",
+   "city_zip": "POINCIANA, FL- 34759",
+   "judgment_amount": 237955.03,
+   "assessed_value": 219838.0,
+   "parcel_id": "282713933480010160",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=282713933480010160",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1524380",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 108% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5468,23 +5503,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "1733 CANAAN LOOP",
+   "city_zip": "DUNDEE, FL- 33838",
+   "judgment_amount": 317540.21,
+   "assessed_value": 214529.0,
+   "parcel_id": "272827835826001530",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272827835826001530",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1524383",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 148% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5678,13 +5717,13 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "871 FILLMORE CT",
+   "city_zip": "DAVENPORT, FL- 33837",
+   "judgment_amount": 312124.44,
+   "assessed_value": 335446.0,
+   "parcel_id": "272705726011001210",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272705726011001210",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1524390",
@@ -5693,8 +5732,6 @@
     "flags": [],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5713,23 +5750,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "1976 VISTA VIEW DR",
+   "city_zip": "LAKELAND, FL- 33813",
+   "judgment_amount": 501653.55,
+   "assessed_value": 475450.0,
+   "parcel_id": "242908279501000180",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242908279501000180",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1524541",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 106% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5748,23 +5789,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "6912 MOSSY OAK LN",
+   "city_zip": "LAKELAND, FL- 33810",
+   "judgment_amount": 306448.61,
+   "assessed_value": 247119.0,
+   "parcel_id": "232717001102000010",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232717001102000010",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1528818",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 124% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5783,23 +5828,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "5505 LAKE LUTHER RD",
+   "city_zip": "LAKELAND, FL- 33805",
+   "judgment_amount": 311632.95,
+   "assessed_value": 261474.0,
+   "parcel_id": "242720000000022230",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=242720000000022230",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1524543",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 119% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5818,23 +5867,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "4239 MOON SHADOW LOOP",
+   "city_zip": "MULBERRY, FL- 33860",
+   "judgment_amount": 398808.35,
+   "assessed_value": 298376.0,
+   "parcel_id": "232927142003000080",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=232927142003000080",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1529018",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 134% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -5958,23 +6011,27 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
+   "address": "1003 SUGARWOOD ST",
+   "city_zip": "DAVENPORT, FL- 33837",
+   "judgment_amount": 529723.35,
+   "assessed_value": 354624.0,
+   "parcel_id": "272705726014000580",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
-   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=272705726014000580",
    "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1529022",
     "plaintiff_max_bid": "Hidden",
     "proof_of_publication": "",
-    "flags": [],
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 149% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
@@ -6650,7 +6707,7 @@
    "case_number": "2025-CA-011809-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "3024 RIVERSIDE PARK RD",
@@ -6681,7 +6738,7 @@
    "id": "Orange|2025-CA-011809-O|2027-01-06",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -8466,6 +8523,360 @@
    "id": "Polk|2026CA001916A000BA|2027-01-08",
    "first_seen": "2026-12-20",
    "is_new": false,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-11",
+   "case_number": "2026-CA-002686-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "7408 NAVEL TREE CT",
+   "city_zip": "ORLANDO, 32818",
+   "judgment_amount": 383367.79,
+   "assessed_value": 333960.0,
+   "parcel_id": "282223474000150",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260528277",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282223474000150",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1521615",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 115% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-002686-O|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2024CA001493000000",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1528413",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2024CA001493000000|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2024CA004034000000",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1533148",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2024CA004034000000|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2025CA002550A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1533150",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA002550A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2025CA003623A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1533631",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA003623A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2025CA005096A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1533430",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA005096A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2025CA005194A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1528421",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA005194A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2026CA000439A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1529263",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA000439A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2026CA000605A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1532442",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA000605A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-11",
+   "case_number": "2026CA001096A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/11/2027",
+   "extra": {
+    "auction_id": "1532444",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA001096A000BA|2027-01-11",
+   "first_seen": "2026-12-21",
+   "is_new": true,
    "status_changed": false
   }
  ]
