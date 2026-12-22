@@ -11,13 +11,14 @@ jobs:
       - name: Find status update calls in site scripts
         shell: bash +e +o pipefail {0}
         run: |
+          UA="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
           B=https://myorangeclerk.realforeclose.com
-          curl -s -L -c j -b j -A "Mozilla/5.0" "$B/index.cfm" -o /dev/null
-          curl -s -L -c j -b j -A "Mozilla/5.0" "$B/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/22/2026" -o p.html
+          curl -s -L -c j -b j -A "$UA" "$B/index.cfm" -o /dev/null
+          curl -s -L -c j -b j -A "$UA" "$B/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/22/2026" -o p.html
           wc -c p.html; grep -io "<script[^>]*>" p.html | sort -u
           for js in $(grep -io "<script[^>]*src=[\"'][^\"']*" p.html | sed "s/.*src=[\"']//I" | sort -u); do
             case "$js" in http*) u="$js";; /*) u="$B$js";; *) u="$B/$js";; esac
-            curl -s -L -A "Mozilla/5.0" "$u" -o s.js
+            curl -s -L -A "$UA" "$u" -o s.js
             echo "=== $u $(wc -c < s.js)"
             grep -o '.\{200\}FNC.\{300\}' s.js | head -10
             grep -o '.\{150\}ASTAT_MSGB.\{350\}' s.js | head -4
