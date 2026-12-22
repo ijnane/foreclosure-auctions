@@ -1,0 +1,25 @@
+name: Probe auction scripts
+
+on:
+  push:
+    paths: [".github/workflows/probe.yml"]
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Find status update calls in site scripts
+        shell: bash +e +o pipefail {0}
+        run: |
+          B=https://myorangeclerk.realforeclose.com
+          curl -s -c j -b j -A "Mozilla/5.0" "$B/index.cfm" -o /dev/null
+          curl -s -c j -b j -A "Mozilla/5.0" "$B/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/22/2026" -o p.html
+          grep -o 'src="[^"]*\.js[^"]*"' p.html | sort -u
+          for js in $(grep -o 'src="[^"]*\.js[^"]*"' p.html | sed 's/src="//;s/"$//' | sort -u); do
+            case "$js" in http*) u="$js";; /*) u="$B$js";; *) u="$B/$js";; esac
+            curl -s -A "Mozilla/5.0" "$u" -o s.js
+            echo "=== $u $(wc -c < s.js)"
+            grep -o '.\{200\}FNC=[A-Z]*.\{300\}' s.js | head -8
+            grep -o '.\{150\}ASTAT_MSG.\{250\}' s.js | head -6
+          done
+          echo "=== inline"; grep -o '.\{200\}FNC=.\{300\}' p.html | head -5
