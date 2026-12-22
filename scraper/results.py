@@ -57,6 +57,10 @@ def day_results(county: str, day) -> list[dict]:
                 break
             seen.update(ids)
             st = stats(data.get("retHTML", ""))
+            if page == 0 and area == "C" and "--debug" in sys.argv:
+                raw = expand(data.get("retHTML", ""))
+                i = raw.find("AUCTION_STATS")
+                print("RAW", raw[i - 50:i + 1500].replace("\n", " "))
             for sale in parse_items(data.get("retHTML", ""), county, day, base):
                 aid = sale.extra.get("auction_id")
                 if aid not in new:

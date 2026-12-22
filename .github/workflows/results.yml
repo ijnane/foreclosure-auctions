@@ -17,23 +17,19 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
       - name: Online counties
-        run: python -m scraper.results "${{ inputs.date }}"
+        run: python -m scraper.results "${{ inputs.date }}" --debug
       - name: Lake sale detail pages
         shell: bash +e +o pipefail {0}
         run: |
-          curl -s --max-time 40 -A "Mozilla/5.0" https://foreclosurecalendar.lakecountyclerkfl.gov/default.aspx -o lake.html
-          d=$(date -d "${{ inputs.date }}" +%-m/%-d)
-          python - "$d" <<'PY'
-          import re, sys, subprocess
-          html = open("lake.html").read()
-          ids = []
-          for m in re.finditer(r'event_time[^>]*>\s*\w+, (\d+/\d+).*?sale_details\.aspx\?id=(\d+)', html, re.S):
-              if m.group(1) == sys.argv[1]:
-                  ids.append(m.group(2))
-          print("Lake sales on", sys.argv[1], ids)
-          for i in ids[:3]:
-              page = subprocess.run(["curl", "-s", "--max-time", "40", f"https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id={i}"], capture_output=True, text=True).stdout
+          python - "${{ inputs.date }}" <<'PY'
+          import json, re, sys, subprocess
+          from datetime import datetime
+          day = datetime.strptime(sys.argv[1], "%m/%d/%Y").date().isoformat()
+          sales = [s for s in json.load(open("docs/auctions.json"))["sales"] if s["county"] == "Lake" and s["sale_date"] == day]
+          print("Lake sales on", day, len(sales))
+          for s in sales[:3]:
+              page = subprocess.run(["curl", "-s", "--max-time", "40", s["source_url"]], capture_output=True, text=True).stdout
               text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S)))
               i0 = text.find("WHEN:")
-              print("LAKE", i, text[i0:i0 + 700])
+              print("LAKE", s["case_number"], text[i0:i0 + 600])
           PY
