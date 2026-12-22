@@ -16,11 +16,5 @@ jobs:
           curl -s -L -c j -b j -A "$UA" "$B/index.cfm" -o /dev/null
           curl -s -L -c j -b j -A "$UA" "$B/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/22/2026" -o p.html
           wc -c p.html; grep -io "<script[^>]*>" p.html | sort -u
-          for js in $(grep -io "<script[^>]*src=[\"'][^\"']*" p.html | sed "s/.*src=[\"']//I" | sort -u); do
-            case "$js" in http*) u="$js";; /*) u="$B$js";; *) u="$B/$js";; esac
-            curl -s -L -A "$UA" "$u" -o s.js
-            echo "=== $u $(wc -c < s.js)"
-            grep -o '.\{200\}FNC.\{300\}' s.js | head -10
-            grep -o '.\{150\}ASTAT_MSGB.\{350\}' s.js | head -4
-          done
-          echo "=== inline"; grep -o '.\{200\}FNC.\{300\}' p.html | head -8
+          curl -s -L -A "$UA" "$B/CORE/System/JS/auction.js" | sed 's/^/JS| /'
+          grep -n -i 'update\|astat\|zmethod' p.html | sed 's/^/HTML| /' | cut -c1-400 | head -40
