@@ -57,14 +57,24 @@ def day_results(county: str, day) -> list[dict]:
                 break
             seen.update(ids)
             st = stats(data.get("retHTML", ""))
-            if page == 0 and area == "C" and "--debug" in sys.argv:
-                for fnc in ("UPDATE",):
-                    r = get(
-                        s,
-                        f"{base}/index.cfm?zaction=AUCTION&ZMETHOD=UPDATE&FNC={fnc}&ref={','.join(ids)}&tx={int(time.time() * 1000)}",
-                        headers={"X-Requested-With": "XMLHttpRequest", "Referer": url},
-                    )
-                    print("RAW", fnc, r.status_code, r.text[:2500].replace("\n", " "))
+            upd = get(
+                s,
+                f"{base}/index.cfm?zaction=AUCTION&ZMETHOD=UPDATE&FNC=UPDATE&ref={','.join(ids)},&tx={int(time.time() * 1000)}",
+                headers={"X-Requested-With": "XMLHttpRequest", "Referer": url},
+            )
+            try:
+                items = upd.json().get("ADATA", {}).get("AITEM", [])
+            except ValueError:
+                items = []
+                print("UPDATE not JSON:", upd.status_code, upd.text[:300], file=sys.stderr)
+            for it in items:
+                st[str(it.get("AID"))] = {
+                    k: v for k, v in {
+                        it.get("A") or "status": it.get("B"),
+                        it.get("C") or "amount": it.get("D"),
+                        it.get("SL") or "sold_to": it.get("ST"),
+                    }.items() if v not in (None, "")
+                }
             for sale in parse_items(data.get("retHTML", ""), county, day, base):
                 aid = sale.extra.get("auction_id")
                 if aid not in new:

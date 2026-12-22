@@ -17,7 +17,7 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
       - name: Online counties
-        run: python -m scraper.results "${{ inputs.date }}" --debug
+        run: python -m scraper.results "${{ inputs.date }}"
       - name: Lake sale detail pages
         shell: bash +e +o pipefail {0}
         run: |
