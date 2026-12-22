@@ -1,0 +1,84 @@
+"""Print auction results (sold amount, winner) for one day from the RealForeclose counties.
+
+Usage: python -m scraper.results 12/22/2026
+"""
+
+from __future__ import annotations
+
+import json
+import sys
+import time
+from datetime import datetime
+
+from bs4 import BeautifulSoup
+
+from .common import clean, get, money, new_session
+from .realforeclose import SITES, expand, has_auctions, parse_items
+
+
+def stats(ret_html: str) -> dict[str, dict[str, str]]:
+    """Map auction id -> {label: value} from the result box at the top of each auction."""
+    soup = BeautifulSoup(expand(ret_html), "html.parser")
+    out = {}
+    for item in soup.select("div[aid]"):
+        box = item.select_one(".AUCTION_STATS")
+        pairs: dict[str, str] = {}
+        if box:
+            labels = box.select(".ASTAT_LBL")
+            for lbl in labels:
+                val = lbl.find_next_sibling(class_="Astat_DATA")
+                key = clean(lbl.get_text()).rstrip(":")
+                if key:
+                    pairs[key] = clean(val.get_text(" ")) if val else ""
+        out[item.get("aid")] = pairs
+    return out
+
+
+def day_results(county: str, day) -> list[dict]:
+    base = f"https://{SITES[county]}.realforeclose.com"
+    s = new_session()
+    get(s, f"{base}/index.cfm")
+    url = f"{base}/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate={day:%m/%d/%Y}"
+    if not has_auctions(get(s, url).text):
+        return []
+    rows = []
+    for area in ("W", "C"):
+        seen = set()
+        for page in range(30):
+            data = get(
+                s,
+                f"{base}/index.cfm?zaction=AUCTION&Zmethod=UPDATE&FNC=LOAD&AREA={area}"
+                f"&PageDir={0 if page == 0 else 1}&doR=1&bypassPage=0&tx={int(time.time() * 1000)}",
+                headers={"X-Requested-With": "XMLHttpRequest", "Referer": url},
+            ).json()
+            ids = [i for i in (data.get("rlist") or "").split(",") if i]
+            new = set(ids) - seen
+            if not new:
+                break
+            seen.update(ids)
+            st = stats(data.get("retHTML", ""))
+            for sale in parse_items(data.get("retHTML", ""), county, day, base):
+                aid = sale.extra.get("auction_id")
+                if aid not in new:
+                    continue
+                rows.append({
+                    "county": county,
+                    "area": "open" if area == "W" else "closed",
+                    "case": sale.case_number,
+                    "address": f"{sale.address}, {sale.city_zip}".strip(", "),
+                    "judgment": sale.judgment_amount,
+                    "assessed": sale.assessed_value,
+                    "result": st.get(aid, {}),
+                })
+    return rows
+
+
+def main() -> None:
+    day = datetime.strptime(sys.argv[1], "%m/%d/%Y").date()
+    for county in SITES:
+        for row in day_results(county, day):
+            print(json.dumps(row))
+
+
+if __name__ == "__main__":
+    main()
