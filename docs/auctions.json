@@ -1,544 +1,18 @@
 {
- "generated_at": "2026-12-21T15:01:41-05:00",
+ "generated_at": "2026-12-22T13:07:48-05:00",
  "window": {
-  "start": "2026-12-21",
-  "end": "2027-01-11"
+  "start": "2026-12-22",
+  "end": "2027-01-12"
  },
  "counts": {
-  "Orange": 97,
-  "Osceola": 16,
-  "Lake": 32,
-  "Polk": 80,
-  "Seminole": 16
+  "Orange": 119,
+  "Osceola": 30,
+  "Lake": 26,
+  "Polk": 89,
+  "Seminole": 34
  },
  "errors": {},
  "sales": [
-  {
-   "county": "Orange",
-   "sale_date": "2026-12-21",
-   "case_number": "2024-CA-008178-O",
-   "sale_time": "",
-   "location": "Online",
-   "status": "Closed or canceled",
-   "plaintiff": "",
-   "defendant": "",
-   "address": "9621 WINDY RIDGE RD",
-   "city_zip": "WINDERMERE, 34786",
-   "judgment_amount": 128676.72,
-   "assessed_value": 850000.0,
-   "parcel_id": "282304936700005",
-   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260476330",
-   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282304936700005",
-   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/21/2026",
-   "extra": {
-    "auction_id": "1517574",
-    "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending",
-    "flags": [
-     {
-      "level": "ok",
-      "text": "Judgment is 15% of assessed value, so possible equity.",
-      "basis": "estimated"
-     }
-    ],
-    "missing": [
-     "plaintiff",
-     "liens (code enforcement, taxes) not checked"
-    ],
-    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
-   },
-   "id": "Orange|2024-CA-008178-O|2026-12-21",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Orange",
-   "sale_date": "2026-12-21",
-   "case_number": "2026-CA-006106-O",
-   "sale_time": "",
-   "location": "Online",
-   "status": "Closed or canceled",
-   "plaintiff": "",
-   "defendant": "",
-   "address": "611 RIDGEFIELD AVE",
-   "city_zip": "OCOEE, 34761",
-   "judgment_amount": 325257.25,
-   "assessed_value": 267430.0,
-   "parcel_id": "282216955400400",
-   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260466569",
-   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282216955400400",
-   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/21/2026",
-   "extra": {
-    "auction_id": "1525681",
-    "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Judgment is 122% of assessed value, so likely little equity (assessed value often runs below market).",
-      "basis": "estimated"
-     }
-    ],
-    "missing": [
-     "plaintiff",
-     "liens (code enforcement, taxes) not checked"
-    ],
-    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
-   },
-   "id": "Orange|2026-CA-006106-O|2026-12-21",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2020CA001954",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Per Judge",
-   "plaintiff": "US BANK TRUST NATIONAL ASSOCIATION",
-   "defendant": "JERRY HIMES ET AL",
-   "address": "1302 E CROOKED LAKE DR",
-   "city_zip": "EUSTIS, 32726",
-   "judgment_amount": null,
-   "assessed_value": 330189.0,
-   "parcel_id": "131926100000002700",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1193401",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20707",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2020CA001954|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2025CA002259",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
-   "plaintiff": "LAKEVIEW LOAN SEVICING LLC",
-   "defendant": "ALMA OSVELIA RECINOS PALINE ET AL",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
-   "case_url": "",
-   "parcel_url": "",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20703",
-   "extra": {
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "assessed value",
-     "address",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2025CA002259|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2025CA002386",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Order",
-   "plaintiff": "CROSSCOUNTRY MORTGAGE LLC",
-   "defendant": "ZACHARY CUENCA AKA ZACHARY THOMAS CUENCA ET AL",
-   "address": "471 KESTREL DR",
-   "city_zip": "GROVELAND, 34736",
-   "judgment_amount": null,
-   "assessed_value": 279595.0,
-   "parcel_id": "092225003000021600",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3896791",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20735",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2025CA002386|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000018",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
-   "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
-   "defendant": "DANIEL ELIAS MARTINEZ ET AL",
-   "address": "13307 MONET CT",
-   "city_zip": "CLERMONT, 34711",
-   "judgment_amount": null,
-   "assessed_value": 285173.0,
-   "parcel_id": "252226130000E00802",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3853670",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20704",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000018|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000073",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Per Judge",
-   "plaintiff": "ROCKET MORTGAGE LLC",
-   "defendant": "CHRISTINA GRACE WICHTNER ET AL",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
-   "case_url": "",
-   "parcel_url": "",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20711",
-   "extra": {
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "assessed value",
-     "address",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000073|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000243",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Other",
-   "plaintiff": "MUSTIQUE HOLDINGS LLC",
-   "defendant": "THE UNKNOWN HEIRS DEVISEES GRANTEES ASSIGNEES LIEN...",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
-   "case_url": "",
-   "parcel_url": "",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20732",
-   "extra": {
-    "flags": [
-     {
-      "level": "warn",
-      "text": "Owner appears to be deceased (heirs named). Title can be messier.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "assessed value",
-     "address",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000243|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": true
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000428",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
-   "plaintiff": "PNC BANK NATIONAL ASSOCIATION",
-   "defendant": "JENNIFER L JULSON ET AL",
-   "address": "11209 SIPE LN",
-   "city_zip": "HOWEY IN THE HILLS, 34737",
-   "judgment_amount": null,
-   "assessed_value": 693581.0,
-   "parcel_id": "352025013000001002",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3854468",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20706",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000428|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000443",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
-   "plaintiff": "CMG MORTGAGE INC",
-   "defendant": "ERICH FELDER STOKES ET AL",
-   "address": "306 LEE ST",
-   "city_zip": "LEESBURG, 34748",
-   "judgment_amount": null,
-   "assessed_value": 72535.0,
-   "parcel_id": "261924390004400103",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1804761",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20705",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000443|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000671",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Order",
-   "plaintiff": "MISSION CARMEL CONDOMINIUM ASSOCIATION INC",
-   "defendant": "DEBORAH R SWOPE ET AL",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": null,
-   "assessed_value": null,
-   "parcel_id": "",
-   "case_url": "",
-   "parcel_url": "",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20712",
-   "extra": {
-    "flags": [
-     {
-      "level": "warn",
-      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "assessed value",
-     "address",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000671|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA000732",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
-   "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
-   "defendant": "PATRICIA M COMBS ET AL",
-   "address": "11113 PINE RIDGE RD",
-   "city_zip": "LEESBURG, 34788",
-   "judgment_amount": null,
-   "assessed_value": 254207.0,
-   "parcel_id": "241925030000C00300",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=1768730",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20701",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA000732|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA001329",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Notice of Bankruptcy",
-   "plaintiff": "PLANET HOME LENDING LLC",
-   "defendant": "MARISA MUNIZ ET AL",
-   "address": "13 KRISTIN LN",
-   "city_zip": "EUSTIS, 32726",
-   "judgment_amount": null,
-   "assessed_value": 191380.0,
-   "parcel_id": "331826005000001700",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2743824",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20702",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "info",
-      "text": "Mortgage lender is foreclosing.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA001329|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": true
-  },
-  {
-   "county": "Lake",
-   "sale_date": "2026-12-22",
-   "case_number": "2026CA001352",
-   "sale_time": "11:00 AM",
-   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Canceled Order",
-   "plaintiff": "GROVES AT BAYTREE HOMEOWNERS ASSOCIATION INC",
-   "defendant": "MONA Z YOUNG",
-   "address": "4531 TREASURE CAY RD",
-   "city_zip": "TAVARES, 32778",
-   "judgment_amount": null,
-   "assessed_value": 268144.0,
-   "parcel_id": "251925018100010900",
-   "case_url": "",
-   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3817293",
-   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20731",
-   "extra": {
-    "address_source": "Matched by owner name at the Lake County Property Appraiser",
-    "flags": [
-     {
-      "level": "warn",
-      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
-      "basis": "confirmed"
-     }
-    ],
-    "missing": [
-     "judgment amount",
-     "case link",
-     "liens (code enforcement, taxes) not checked"
-    ]
-   },
-   "id": "Lake|2026CA001352|2026-12-22",
-   "first_seen": "2026-12-19",
-   "is_new": false,
-   "status_changed": false
-  },
   {
    "county": "Orange",
    "sale_date": "2026-12-22",
@@ -584,7 +58,7 @@
    "case_number": "2024-CA-002293-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "3356 ROBERT TRENT JONES DR UNI",
@@ -609,7 +83,7 @@
    "id": "Orange|2024-CA-002293-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -617,7 +91,7 @@
    "case_number": "2025-CA-006684-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "2913 EAGLE LAKE DR",
@@ -648,7 +122,7 @@
    "id": "Orange|2025-CA-006684-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -656,7 +130,7 @@
    "case_number": "2025-CA-007108-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "14361 FIELDSTONE LAKE WAY",
@@ -687,7 +161,7 @@
    "id": "Orange|2025-CA-007108-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -773,7 +247,7 @@
    "case_number": "2026-CA-005387-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "4111 SHERLOCK CT",
@@ -804,7 +278,7 @@
    "id": "Orange|2026-CA-005387-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -812,7 +286,7 @@
    "case_number": "2026-CA-005657-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "7313 DANIEL WEBSTER DR UNIT O-",
@@ -843,7 +317,7 @@
    "id": "Orange|2026-CA-005657-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -882,7 +356,7 @@
    "id": "Orange|2026-CC-008490-O|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Polk",
@@ -962,7 +436,7 @@
    "case_number": "2025CA002603A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "2831 MAINE AVE",
@@ -993,7 +467,7 @@
    "id": "Polk|2025CA002603A000BA|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1040,7 +514,7 @@
    "case_number": "2025CA003931A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "724 W CENTRAL AVE",
@@ -1071,7 +545,7 @@
    "id": "Polk|2025CA003931A000BA|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1079,7 +553,7 @@
    "case_number": "2025CA004532A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "111 6TH ST JPV",
@@ -1110,7 +584,7 @@
    "id": "Polk|2025CA004532A000BA|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1118,7 +592,7 @@
    "case_number": "2026CA001247A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "374 FELTRIM RESERVE BLVD",
@@ -1149,7 +623,7 @@
    "id": "Polk|2026CA001247A000BA|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1157,7 +631,7 @@
    "case_number": "2026CA001605A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "600 OAKLAND RD",
@@ -1182,7 +656,7 @@
    "id": "Polk|2026CA001605A000BA|2026-12-22",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1268,7 +742,7 @@
    "case_number": "2026CA000937A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "825 WHISPER WOODS DR",
@@ -1293,7 +767,7 @@
    "id": "Polk|2026CA000937A000BA|2026-12-23",
    "first_seen": "2026-12-19",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -1502,7 +976,7 @@
    "address": "1774 SAGE CREEK CT",
    "city_zip": "ORLANDO, 32824",
    "judgment_amount": 454042.27,
-   "assessed_value": 318870.0,
+   "assessed_value": 314760.0,
    "parcel_id": "302406734800350",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260554092",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/302406734800350",
@@ -1510,11 +984,11 @@
    "extra": {
     "auction_id": "1529752",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending",
+    "proof_of_publication": "Received",
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 142% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 144% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -1541,7 +1015,7 @@
    "address": "1942 CORNER GLEN DR",
    "city_zip": "ORLANDO, 32820",
    "judgment_amount": 23360.69,
-   "assessed_value": 334621.0,
+   "assessed_value": 332980.0,
    "parcel_id": "322217137804140",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260644740",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322217137804140",
@@ -1549,7 +1023,7 @@
    "extra": {
     "auction_id": "1530411",
     "plaintiff_max_bid": "Hidden",
-    "proof_of_publication": "Pending",
+    "proof_of_publication": "Received",
     "flags": [
      {
       "level": "warn",
@@ -1829,7 +1303,7 @@
    "id": "Polk|2025CA004449A000BA|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Polk",
@@ -2360,8 +1834,8 @@
     "address_candidates": [
      "1205 DORA AVE TAVARES, 32778 (RAMIREZ JOSE & ROSE)",
      "917 OAK DR (RAMIREZ JOSE L)",
-     "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)",
      "1014 PARK CENTRAL CIR GROVELAND, 34736 (RAMIREZ JOSE A & JENNY N IBARRA)",
+     "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)",
      "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)"
     ],
     "flags": [
@@ -2495,13 +1969,13 @@
    "case_number": "2025-CA-012602-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "13650 EMERALDVIEW DR",
    "city_zip": "ORLANDO, 32828",
    "judgment_amount": 10428.35,
-   "assessed_value": 420445.0,
+   "assessed_value": 430870.0,
    "parcel_id": "312226904900760",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260542191",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312226904900760",
@@ -2526,7 +2000,7 @@
    "id": "Orange|2025-CA-012602-O|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -2614,7 +2088,7 @@
    "address": "730 MAROTTA LOOP",
    "city_zip": "OCOEE, 34761",
    "judgment_amount": 10261.53,
-   "assessed_value": 278509.0,
+   "assessed_value": 276920.0,
    "parcel_id": "282206865700330",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260601434",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282206865700330",
@@ -2717,7 +2191,7 @@
    "case_number": "2025CA002509A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "735 SUNSET AVE S",
@@ -2742,6 +2216,40 @@
    "id": "Polk|2025CA002509A000BA|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
+   "status_changed": true
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2026-12-29",
+   "case_number": "2025CA000591",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "3507 S PARK AVE",
+   "city_zip": "SANFORD, FL- 32773",
+   "judgment_amount": 554412.4,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=12/29/2026",
+   "extra": {
+    "auction_id": "1535265",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA000591|2026-12-29",
+   "first_seen": "2026-12-22",
+   "is_new": true,
    "status_changed": false
   },
   {
@@ -2815,7 +2323,7 @@
    "id": "Seminole|2025CA001455|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Seminole",
@@ -2849,7 +2357,7 @@
    "id": "Seminole|2025CA002981|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Seminole",
@@ -3118,7 +2626,7 @@
    "address": "5001 LATROBE DR",
    "city_zip": "WINDERMERE, 34786",
    "judgment_amount": 2020376.52,
-   "assessed_value": 1971063.0,
+   "assessed_value": 2107040.0,
    "parcel_id": "282316389900290",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20250062751",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282316389900290",
@@ -3170,7 +2678,7 @@
    "id": "Orange|2025-CA-004661-O|2027-01-04",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Orange",
@@ -3256,7 +2764,7 @@
    "address": "6000 METROWEST BLVD UNIT 206",
    "city_zip": "ORLANDO, 32835",
    "judgment_amount": 15852.17,
-   "assessed_value": 163890.0,
+   "assessed_value": 178330.0,
    "parcel_id": "282301557300206",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260582831",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282301557300206",
@@ -3818,7 +3326,7 @@
    "address": "13051 GRAND BANK LN",
    "city_zip": "ORLANDO, 32825",
    "judgment_amount": 380497.16,
-   "assessed_value": 281858.0,
+   "assessed_value": 289468.0,
    "parcel_id": "312309020600240",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260393563",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312309020600240",
@@ -3830,7 +3338,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 135% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 131% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -3857,7 +3365,7 @@
    "address": "14247 WARD RD",
    "city_zip": "ORLANDO, 32824",
    "judgment_amount": 729533.76,
-   "assessed_value": 522488.0,
+   "assessed_value": 536595.0,
    "parcel_id": "302433495701500",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20250126817",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/302433495701500",
@@ -3869,7 +3377,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 140% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 136% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -3896,7 +3404,7 @@
    "address": "1204 EASTON ST",
    "city_zip": "ORLANDO, 32825",
    "judgment_amount": 234949.42,
-   "assessed_value": 51478.0,
+   "assessed_value": 52868.0,
    "parcel_id": "302224236000055",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260593816",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/302224236000055",
@@ -3908,7 +3416,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 456% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 444% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -3935,7 +3443,7 @@
    "address": "2004 CRICKET DR",
    "city_zip": "ORLANDO, 32808",
    "judgment_amount": 190347.55,
-   "assessed_value": 177290.0,
+   "assessed_value": 172850.0,
    "parcel_id": "282213756820090",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260605790",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282213756820090",
@@ -3947,7 +3455,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 107% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 110% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -3999,7 +3507,7 @@
    "id": "Orange|2025-CA-006125-O|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Orange",
@@ -4081,7 +3589,7 @@
    "address": "14857 ROYAL POINCIANA DR",
    "city_zip": "ORLANDO, 32828",
    "judgment_amount": 53777.42,
-   "assessed_value": 530590.0,
+   "assessed_value": 523210.0,
    "parcel_id": "322305100400720",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260597335",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/322305100400720",
@@ -4330,7 +3838,7 @@
    "address": "5214 GAYMAR DR",
    "city_zip": "ORLANDO, 32818",
    "judgment_amount": 234982.06,
-   "assessed_value": 248690.0,
+   "assessed_value": 245350.0,
    "parcel_id": "282202353801690",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260562585",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282202353801690",
@@ -4441,7 +3949,7 @@
    "address": "1610 BENNETT RD",
    "city_zip": "ORLANDO, 32803",
    "judgment_amount": 298864.82,
-   "assessed_value": 231975.0,
+   "assessed_value": 238238.0,
    "parcel_id": "302220032801140",
    "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260559037",
    "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/302220032801140",
@@ -4453,7 +3961,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 129% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 125% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -4586,13 +4094,13 @@
    "status": "Scheduled",
    "plaintiff": "",
    "defendant": "",
-   "address": "",
-   "city_zip": "",
-   "judgment_amount": 0.0,
-   "assessed_value": null,
-   "parcel_id": "",
-   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/",
-   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/",
+   "address": "860 N ORANGE AVE UNIT 355",
+   "city_zip": "ORLANDO, 32801",
+   "judgment_amount": 194307.42,
+   "assessed_value": 213500.0,
+   "parcel_id": "292223597400355",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260444568",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292223597400355",
    "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/05/2027",
    "extra": {
     "auction_id": "1535013",
@@ -4601,15 +4109,13 @@
     "flags": [],
     "missing": [
      "plaintiff",
-     "assessed value",
-     "address",
      "liens (code enforcement, taxes) not checked"
     ],
     "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
    },
    "id": "Orange|2026-CA-005323-O|2027-01-05",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6421,7 +5927,7 @@
    "case_number": "2022-CA-002022-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "632 LOST GROVE CIR",
@@ -6446,7 +5952,7 @@
    "id": "Orange|2022-CA-002022-O|2027-01-06",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -6738,7 +6244,7 @@
    "id": "Orange|2025-CA-011809-O|2027-01-06",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Orange",
@@ -8561,7 +8067,7 @@
    },
    "id": "Orange|2026-CA-002686-O|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8596,7 +8102,7 @@
    },
    "id": "Polk|2024CA001493000000|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8631,7 +8137,7 @@
    },
    "id": "Polk|2024CA004034000000|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8666,7 +8172,7 @@
    },
    "id": "Polk|2025CA002550A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8701,7 +8207,7 @@
    },
    "id": "Polk|2025CA003623A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8736,7 +8242,7 @@
    },
    "id": "Polk|2025CA005096A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8771,7 +8277,7 @@
    },
    "id": "Polk|2025CA005194A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8806,7 +8312,7 @@
    },
    "id": "Polk|2026CA000439A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8841,7 +8347,7 @@
    },
    "id": "Polk|2026CA000605A000BA|2027-01-11",
    "first_seen": "2026-12-21",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -8876,6 +8382,2579 @@
    },
    "id": "Polk|2026CA001096A000BA|2027-01-11",
    "first_seen": "2026-12-21",
+   "is_new": false,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002343",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Scheduled",
+   "plaintiff": "US BANK NATIONAL ASSOCIATION AS INDENTURE TRUSTEE ON BEHALF OF AND WITH RESPECT TO AJAX MORTGAGE LOAN TRUST 2021-F, MORTGAGE-BACKED SECURITIES, SERIES 2021-F",
+   "defendant": "JARRELL TAYRON HOPKINS ET AL",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "",
+   "parcel_url": "",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20748",
+   "extra": {
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2025CA002343|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002368",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Scheduled",
+   "plaintiff": "ROCKET MORTGAGE LLC SBM NATIONSTAR MORTGAGE LLC",
+   "defendant": "JERRY BROOME JR ET AL",
+   "address": "508 DELTA AVE",
+   "city_zip": "GROVELAND, 34736",
+   "judgment_amount": null,
+   "assessed_value": 320227.0,
+   "parcel_id": "032225030000012400",
+   "case_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3896969",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20696",
+   "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2025CA002368|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002490",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Scheduled",
+   "plaintiff": "FREEDOM MORTGAGE CORPORATION",
+   "defendant": "JENNIFER L JULSON ET AL",
+   "address": "11209 SIPE LN",
+   "city_zip": "HOWEY IN THE HILLS, 34737",
+   "judgment_amount": null,
+   "assessed_value": 693581.0,
+   "parcel_id": "352025013000001002",
+   "case_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3854468",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20638",
+   "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2025CA002490|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002857",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Canceled Order",
+   "plaintiff": "VISTAS HOMEOWNERS ASSOCIATION INC",
+   "defendant": "STEPHEN NEWLIN ET AL",
+   "address": "27131 CAMERONS RUN",
+   "city_zip": "LEESBURG, 34748",
+   "judgment_amount": null,
+   "assessed_value": 371440.0,
+   "parcel_id": "142024002500039600",
+   "case_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=3860523",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20639",
+   "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2025CA002857|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CC005329",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Canceled Order",
+   "plaintiff": "VERANDAH PARK HOMEOWNERS ASSOCIATON, INC.",
+   "defendant": "PHILLIP ST. JAMES MAMMON, ET AL",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "",
+   "parcel_url": "",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20670",
+   "extra": {
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2025CC005329|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Lake",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA001227",
+   "sale_time": "11:00 AM",
+   "location": "Lake County Courthouse, 550 W. Main St., Tavares",
+   "status": "Scheduled",
+   "plaintiff": "NEWREZ LL DBA SHELLPOINT MORTGAGE SERVICING",
+   "defendant": "JAIME QUEEN-ROOSEVELT ET AL",
+   "address": "29411 JESSES LN",
+   "city_zip": "LEESBURG, 34748",
+   "judgment_amount": null,
+   "assessed_value": 292423.0,
+   "parcel_id": "022024000300001402",
+   "case_url": "",
+   "parcel_url": "http://www.lakecopropappr.com/property-details.aspx?AltKey=2613408",
+   "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20752",
+   "extra": {
+    "address_source": "Matched by owner name at the Lake County Property Appraiser",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Lake|2026CA001227|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2024-CA-003000-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Closed or canceled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "11461 CITRUS FIELDS PL",
+   "city_zip": "ORLANDO, 32836",
+   "judgment_amount": 95901.05,
+   "assessed_value": 741910.0,
+   "parcel_id": "282415777702280",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260571820",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282415777702280",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1525106",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 13% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2024-CA-003000-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2024-CA-006595-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "2600 KERWOOD CIR",
+   "city_zip": "ORLANDO, 32810",
+   "judgment_amount": 322165.88,
+   "assessed_value": 249850.0,
+   "parcel_id": "292133089900250",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260673896",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292133089900250",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1533016",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 129% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2024-CA-006595-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-002853-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "5288 HONDO WAY",
+   "city_zip": "ORLANDO, 32810",
+   "judgment_amount": 368868.17,
+   "assessed_value": 224130.0,
+   "parcel_id": "292131741607070",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260664397",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292131741607070",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532188",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 165% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-002853-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-004286-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "7001 BLAIR DR",
+   "city_zip": "ORLANDO, 32818",
+   "judgment_amount": 212620.82,
+   "assessed_value": 82285.0,
+   "parcel_id": "282223540300140",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20250617047",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282223540300140",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532391",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 258% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-004286-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-008386-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "6125 CASTLEWOOD LN",
+   "city_zip": "ORLANDO, 32808",
+   "judgment_amount": 160888.9,
+   "assessed_value": 70348.0,
+   "parcel_id": "282213758200180",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260631040",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282213758200180",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529428",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 229% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-008386-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-008446-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Closed or canceled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "825 BELLA VISTA WAY",
+   "city_zip": "ORLANDO, 32825",
+   "judgment_amount": 228360.77,
+   "assessed_value": 273269.0,
+   "parcel_id": "312219388800385",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260445087",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312219388800385",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1525019",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-008446-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-008736-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "2907 WINFIELD ST",
+   "city_zip": "ORLANDO, 32810",
+   "judgment_amount": 248916.74,
+   "assessed_value": 95317.0,
+   "parcel_id": "292128569001330",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260489579",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292128569001330",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1518636",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 261% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-008736-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-010170-O (Ct I)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 3645.73,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260664064",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532119",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-010170-O (Ct I)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2025-CA-011691-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "6105 AMBASSADOR DR",
+   "city_zip": "ORLANDO, 32808",
+   "judgment_amount": 116882.94,
+   "assessed_value": 62852.0,
+   "parcel_id": "282213517606030",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260550301",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282213517606030",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1523633",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 186% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2025-CA-011691-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-000168-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "3703 RIDGEMONT RD",
+   "city_zip": "ORLANDO, 32808",
+   "judgment_amount": 332262.76,
+   "assessed_value": 272540.0,
+   "parcel_id": "282212705108170",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260465186",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282212705108170",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532610",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 122% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-000168-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-000430-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "18339 OLIVER TWIST WAY",
+   "city_zip": "WINTER GARDEN, 34787",
+   "judgment_amount": 783086.19,
+   "assessed_value": 632371.0,
+   "parcel_id": "272407751103300",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260631341",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272407751103300",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529465",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 124% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-000430-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-000871-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1318 SADDLERIDGE DR",
+   "city_zip": "ORLANDO, 32835",
+   "judgment_amount": 576489.22,
+   "assessed_value": 457039.0,
+   "parcel_id": "282235741400850",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260465154",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/282235741400850",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1524144",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 126% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-000871-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-001248-O (COUNT I)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 3575.84,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260663845",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532095",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-001248-O (COUNT I)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-001248-O (COUNT III)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 3511.66,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260663806",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532097",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-001248-O (COUNT III)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-001248-O (COUNT IV)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 2864.54,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260663747",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532096",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-001248-O (COUNT IV)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-003119-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 4843.52,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260624785",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529009",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-003119-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-004052-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "2716 HUNT CLUB LN",
+   "city_zip": "ORLANDO, 32826",
+   "judgment_amount": 71620.31,
+   "assessed_value": 204600.0,
+   "parcel_id": "312215286600400",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260650042",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312215286600400",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530921",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 35% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-004052-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-004272-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 7458.81,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260593179",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1526652",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-004272-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-004914-O (COUNT V,VI)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 5764.96,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260593268",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1526657",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-004914-O (COUNT V,VI)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-005011-O (Ct VIII)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 25749.03,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260663988",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532118",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-005011-O (Ct VIII)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-006298-O (Cts IX, X)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1202 JOHNS COVE LN",
+   "city_zip": "OAKLAND, 34787",
+   "judgment_amount": 23897.84,
+   "assessed_value": 1300810.0,
+   "parcel_id": "272230401500600",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260626635",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/272230401500600",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529182",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-006298-O (Cts IX, X)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-006298-O (Cts V, VI)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 23662.69,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260626612",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529183",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-006298-O (Cts V, VI)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CA-006298-O (cts III, IV)",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 22476.67,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260624816",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/TIMESHARE",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529008",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CA-006298-O (cts III, IV)|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-12",
+   "case_number": "2026-CC-014878-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "13617 LARKTON LN",
+   "city_zip": "ORLANDO, 32832",
+   "judgment_amount": 13383.16,
+   "assessed_value": 443710.0,
+   "parcel_id": "312432230301890",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260633376",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/312432230301890",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529577",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CC-014878-O|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2024 CA 002162 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "CARRINGTON MORTGAGE SERVICES LLC",
+   "defendant": "VELASQUEZ MORAN, LILIANA C; et al",
+   "address": "2826 COMMON CRANE CT",
+   "city_zip": "SAINT CLOUD, 34773",
+   "judgment_amount": null,
+   "assessed_value": 279300.0,
+   "parcel_id": "242631349500014310",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2024 CA 002162 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 000571 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "WHALEY CREEK HOMEOWNERS ASSOCIATION, INC.",
+   "defendant": "SOTO RAMIREZ, OMAYRA; et al",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 000571 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 001335 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "SELENE FINANCE LP; et al",
+   "defendant": "YU, WEN; et al",
+   "address": "1402 WEXFORD WAY",
+   "city_zip": "DAVENPORT, 33896",
+   "judgment_amount": null,
+   "assessed_value": 572800.0,
+   "parcel_id": "3125275134000H0800",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 001335 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 001727 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "COMMERCE BANK & TRUST",
+   "defendant": "PARKWAY CENTER LLC; et al",
+   "address": "5200 SPIRIT DR",
+   "city_zip": "KISSIMMEE, 34746",
+   "judgment_amount": null,
+   "assessed_value": 329100.0,
+   "parcel_id": "032528000000250000",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 001727 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 001922 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "TOORAK CAPITAL PARTNERS LLC",
+   "defendant": "SILBERMAN, SHAMA; et al",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "flags": [],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 001922 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 002129 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "REUNION RESORT & CLUB OF ORLANDO MASTER ASSOC.",
+   "defendant": "ARI DEVELOPMENT & CONSULTING LLC",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 002129 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 002173 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "EAGLE LAKE PHASE 1 SUBDIVISION HOMEOWNERS ASSOCIAT",
+   "defendant": "BUZA, VITALII; et al",
+   "address": "2715 EAGLE CANYON DR S",
+   "city_zip": "KISSIMMEE, 34746",
+   "judgment_amount": null,
+   "assessed_value": 311700.0,
+   "parcel_id": "172629300200010570",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 002173 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2025 CA 002625 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "U.S. BANK NATIONAL ASSOCIATION",
+   "defendant": "ROBINSON, DOREEN CHRISTINE; et al",
+   "address": "4900 PALL MALL ST E",
+   "city_zip": "KISSIMMEE, 34758",
+   "judgment_amount": null,
+   "assessed_value": 329100.0,
+   "parcel_id": "142628525300011480",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2025 CA 002625 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 000171 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "JOE TAYLOR RESTORATION, INC.",
+   "defendant": "TAVOLACCI, ANTHONY; et al",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "flags": [],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 000171 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 000519 MF",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "NEWREZ LLC",
+   "defendant": "WYATT DONES, JOSEPH ENRIQUE; et al",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "flags": [
+     {
+      "level": "info",
+      "text": "Mortgage lender is foreclosing.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 000519 MF|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 001774 CI",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "WESTSIDE MASTER HOMEOWNERS ASSOCIATION, INC.",
+   "defendant": "SCOTT, JASON; et al",
+   "address": "3060 PIRATES RETREAT CT 205",
+   "city_zip": "KISSIMMEE, 34747",
+   "judgment_amount": null,
+   "assessed_value": 182800.0,
+   "parcel_id": "062527314100012050",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 001774 CI|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 001818 CI",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "WESTSIDE MASTER HOMEOWNERS ASSOCIATION, INC.",
+   "defendant": "SAGE VACATIONS LLC; et al",
+   "address": "3050 PIRATES RETREAT CT 303",
+   "city_zip": "KISSIMMEE, 34747",
+   "judgment_amount": null,
+   "assessed_value": 182800.0,
+   "parcel_id": "062527314200023030",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 001818 CI|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 001821 CI",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "WESTSIDE MASTER HOMEOWNERS ASSOCIATION INC",
+   "defendant": "FL235 LLC; et al",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": null,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_candidates": [
+     "3050 PIRATES RETREAT CT 503 KISSIMMEE, 34747 (FL235 LLC)",
+     "3050 PIRATES RETREAT CT 504 KISSIMMEE, 34747 (FL235 LLC)"
+    ],
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 001821 CI|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Osceola",
+   "sale_date": "2027-01-12",
+   "case_number": "2026 CA 001826 CI",
+   "sale_time": "11:00 AM",
+   "location": "Osceola County Historic Courthouse, 3 Courthouse Square, Room 204, Kissimmee",
+   "status": "Scheduled",
+   "plaintiff": "WESTSIDE MASTER HOMEOWNERS ASSOCIATION INC",
+   "defendant": "BAROUCH, LAUREN HERA; et al",
+   "address": "9051 TREASURE TROVE LN 203",
+   "city_zip": "KISSIMMEE, 34747",
+   "judgment_amount": null,
+   "assessed_value": 182800.0,
+   "parcel_id": "062527314300032030",
+   "case_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search",
+   "parcel_url": "",
+   "source_url": "https://courts.osceolaclerk.com/reports/CivilMortgageForeclosuresWeb.pdf",
+   "extra": {
+    "address_source": "Matched by owner name in the Florida Department of Revenue tax roll for Osceola",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "HOA or condo association is foreclosing. A first mortgage likely survives the sale.",
+      "basis": "confirmed"
+     }
+    ],
+    "missing": [
+     "judgment amount",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://courts.osceolaclerk.com/BenchmarkWeb/Home.aspx/Search"
+   },
+   "id": "Osceola|2026 CA 001826 CI|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2018CA002808000000",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1526545",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2018CA002808000000|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA003055A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530145",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA003055A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA004897A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529994",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA004897A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA004961A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529995",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA004961A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CC002430A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1520496",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CC002430A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA000043A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530151",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA000043A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA000187A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530152",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA000187A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA001223A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530154",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA001223A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA003125A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530156",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA003125A000BA|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2022CA001383",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "2908 EGRETS LANDING DR",
+   "city_zip": "LAKE MARY, FL- 32746",
+   "judgment_amount": 420682.0,
+   "assessed_value": 328812.0,
+   "parcel_id": "03-20-30-5PB-0000-0160",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=03-20-30-5PB-0000-0160",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529971",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 128% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2022CA001383|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2023CA004038",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "5643 AUTUMN CHASE CIR",
+   "city_zip": "SANFORD, FL- 32773",
+   "judgment_amount": 393190.67,
+   "assessed_value": 501130.0,
+   "parcel_id": "23-20-30-502-0000-0630",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=23-20-30-502-0000-0630",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530414",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2023CA004038|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2024CA000731",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "188 HILL ST #188",
+   "city_zip": "CASSELBERRY, FL- 32707",
+   "judgment_amount": 202794.93,
+   "assessed_value": 194293.0,
+   "parcel_id": "09-21-30-521-0000-0590",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=09-21-30-521-0000-0590",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530698",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2024CA000731|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2024CA001840",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1319 AMERICAN ELM DR",
+   "city_zip": "ALTAMONTE SPRINGS, FL- 32714",
+   "judgment_amount": 13592.05,
+   "assessed_value": 336519.0,
+   "parcel_id": "20-21-29-514-0000-0480",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=20-21-29-514-0000-0480",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530415",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2024CA001840|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA000036",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "3310 SANFORD AVE",
+   "city_zip": "SANFORD, FL- 32773",
+   "judgment_amount": 186238.1,
+   "assessed_value": 138611.0,
+   "parcel_id": "12-20-30-503-0100-0020",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=12-20-30-503-0100-0020",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1533416",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 134% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA000036|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA000789",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "420 E EVERGREEN AVE",
+   "city_zip": "LONGWOOD, FL- 32750",
+   "judgment_amount": 39829.72,
+   "assessed_value": 212506.0,
+   "parcel_id": "05-21-30-507-0000-0120",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=05-21-30-507-0000-0120",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1522937",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 19% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA000789|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA001651",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "392 CORAL BEACH CIR",
+   "city_zip": "CASSELBERRY, FL- 32707",
+   "judgment_amount": 19074.9,
+   "assessed_value": 135487.0,
+   "parcel_id": "09-21-30-531-0000-0270",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=09-21-30-531-0000-0270",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1532166",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA001651|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA001818",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "133 EASTERN FORK",
+   "city_zip": "LONGWOOD, FL- 32750",
+   "judgment_amount": 249937.37,
+   "assessed_value": 262897.0,
+   "parcel_id": "36-20-29-508-0X00-0220",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=36-20-29-508-0X00-0220",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1534212",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA001818|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA001854",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "513 POLARIS LOOPAPT 109",
+   "city_zip": "CASSELBERRY, FL- 32707",
+   "judgment_amount": 193805.79,
+   "assessed_value": 46859.0,
+   "parcel_id": "21-21-30-522-0000-07C0",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=21-21-30-522-0000-07C0",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1521830",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 414% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA001854|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA001990",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1601 STARGAZER TERR",
+   "city_zip": "SANFORD, FL- 32771",
+   "judgment_amount": 379566.79,
+   "assessed_value": 402833.0,
+   "parcel_id": "17-19-30-5QC-0000-0700",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=17-19-30-5QC-0000-0700",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1533417",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA001990|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002218",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "110 LONG LEAF LN",
+   "city_zip": "ALTAMONTE SPRINGS, FL- 32714",
+   "judgment_amount": 617901.66,
+   "assessed_value": 485050.0,
+   "parcel_id": "15-21-29-511-0A00-0310",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=15-21-29-511-0A00-0310",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1534559",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 127% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA002218|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002671",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Closed or canceled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "633 EASTWOOD CT",
+   "city_zip": "ALTAMONTE SPRINGS, FL- 32714",
+   "judgment_amount": 328228.4,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529974",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA002671|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002698",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1061 LANDMARK LN",
+   "city_zip": "CASSELBERRY, FL- 32707",
+   "judgment_amount": 164523.57,
+   "assessed_value": 180234.0,
+   "parcel_id": "04-21-30-502-0B00-0100",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=04-21-30-502-0B00-0100",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1533614",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA002698|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2025CA002882",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "9414 FLORENCE AVENUE",
+   "city_zip": "APOPKA, FL- 32703",
+   "judgment_amount": 231056.52,
+   "assessed_value": 124226.0,
+   "parcel_id": "19-21-29-505-0000-0030",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=19-21-29-505-0000-0030",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1529476",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 186% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2025CA002882|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA000130",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "963 VINELAND PL",
+   "city_zip": "LAKE MARY, FL- 32746",
+   "judgment_amount": 12355.74,
+   "assessed_value": 196490.0,
+   "parcel_id": "03-20-30-523-0000-1530",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=03-20-30-523-0000-1530",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1533615",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2026CA000130|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA000559",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1203 POMEGRANITE AVE",
+   "city_zip": "SANFORD, FL- 32771",
+   "judgment_amount": 316649.85,
+   "assessed_value": 162869.0,
+   "parcel_id": "25-19-30-5AH-0000-008C",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=25-19-30-5AH-0000-008C",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1534216",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "info",
+      "text": "Judgment is 194% of assessed value, so likely little equity (assessed value often runs below market).",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2026CA000559|2027-01-12",
+   "first_seen": "2026-12-22",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Seminole",
+   "sale_date": "2027-01-12",
+   "case_number": "2026CA001405",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "1904 S MARSHALL AVE",
+   "city_zip": "SANFORD, FL- 32771",
+   "judgment_amount": 46706.03,
+   "assessed_value": 157159.0,
+   "parcel_id": "36-19-30-518-0200-0020",
+   "case_url": "",
+   "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=36-19-30-518-0200-0020",
+   "source_url": "https://seminole.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/12/2027",
+   "extra": {
+    "auction_id": "1530585",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [
+     {
+      "level": "ok",
+      "text": "Judgment is 30% of assessed value, so possible equity.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "case link",
+     "liens (code enforcement, taxes) not checked"
+    ]
+   },
+   "id": "Seminole|2026CA001405|2027-01-12",
+   "first_seen": "2026-12-22",
    "is_new": true,
    "status_changed": false
   }
