@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-25T12:28:24-05:00",
+ "generated_at": "2026-12-26T11:45:23-05:00",
  "window": {
-  "start": "2026-12-25",
-  "end": "2027-01-15"
+  "start": "2026-12-26",
+  "end": "2027-01-16"
  },
  "counts": {
   "Orange": 146,
@@ -884,8 +884,8 @@
      "1205 DORA AVE TAVARES, 32778 (RAMIREZ JOSE & ROSE)",
      "917 OAK DR (RAMIREZ JOSE L)",
      "1014 PARK CENTRAL CIR GROVELAND, 34736 (RAMIREZ JOSE A & JENNY N IBARRA)",
-     "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)",
-     "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)"
+     "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)",
+     "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)"
     ],
     "flags": [
      {
@@ -11961,7 +11961,7 @@
    },
    "id": "Orange|2023-CA-016747-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12000,7 +12000,7 @@
    },
    "id": "Orange|2025-CA-006183-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12039,7 +12039,7 @@
    },
    "id": "Orange|2025-CA-007349-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12078,7 +12078,7 @@
    },
    "id": "Orange|2025-CA-008307-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12112,7 +12112,7 @@
    },
    "id": "Orange|2025-CA-011705-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12151,7 +12151,7 @@
    },
    "id": "Orange|2026-CA-001577-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12190,7 +12190,7 @@
    },
    "id": "Orange|2026-CA-001686-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12229,7 +12229,7 @@
    },
    "id": "Orange|2026-CA-006044-O|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12264,7 +12264,7 @@
    },
    "id": "Polk|2024CA001269000000|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12299,7 +12299,7 @@
    },
    "id": "Polk|2025CA005145A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12334,7 +12334,7 @@
    },
    "id": "Polk|2025CA005200A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12369,7 +12369,7 @@
    },
    "id": "Polk|2025CA005245A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12404,7 +12404,7 @@
    },
    "id": "Polk|2026CA000250A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12439,7 +12439,7 @@
    },
    "id": "Polk|2026CA000956A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12474,7 +12474,7 @@
    },
    "id": "Polk|2026CA001530A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12509,7 +12509,7 @@
    },
    "id": "Polk|2026CA001541A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12544,7 +12544,7 @@
    },
    "id": "Polk|2026CA002149A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12579,7 +12579,7 @@
    },
    "id": "Polk|2026CA002305A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12614,7 +12614,7 @@
    },
    "id": "Polk|2026CA002459A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12649,7 +12649,7 @@
    },
    "id": "Polk|2026CA003804A000BA|2027-01-15",
    "first_seen": "2026-12-25",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   }
  ]
