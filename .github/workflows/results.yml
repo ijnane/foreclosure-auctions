@@ -6,10 +6,18 @@ on:
       date:
         description: "Sale date (MM/DD/YYYY)"
         required: true
+      end_date:
+        description: "Last sale date for a range (MM/DD/YYYY, optional)"
+        required: false
+        default: ""
 
 jobs:
   results:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        county: [Orange, Polk, Seminole]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -17,8 +25,9 @@ jobs:
           python-version: "3.12"
       - run: pip install -q -r requirements.txt
       - name: Online counties
-        run: python -m scraper.results "${{ inputs.date }}"
+        run: python -m scraper.results "${{ inputs.date }}" "${{ inputs.end_date }}" "${{ matrix.county }}"
       - name: Lake sale detail pages
+        if: ${{ matrix.county == 'Orange' && inputs.end_date == '' }}
         shell: bash +e +o pipefail {0}
         run: |
           python - "${{ inputs.date }}" <<'PY'

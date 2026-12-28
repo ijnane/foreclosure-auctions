@@ -1,6 +1,6 @@
-"""Print auction results (sold amount, winner) for one day from the RealForeclose counties.
+"""Print auction results (sold amount, winner) from the RealForeclose counties.
 
-Usage: python -m scraper.results 12/22/2026
+Usage: python -m scraper.results 12/22/2026 [end date] [county]
 """
 
 from __future__ import annotations
@@ -8,7 +8,7 @@ from __future__ import annotations
 import json
 import sys
 import time
-from datetime import datetime
+from datetime import datetime, timedelta
 
 from bs4 import BeautifulSoup
 
@@ -84,6 +84,8 @@ def day_results(county: str, day) -> list[dict]:
                     "area": "open" if area == "W" else "closed",
                     "case": sale.case_number,
                     "address": f"{sale.address}, {sale.city_zip}".strip(", "),
+                    "date": day.isoformat(),
+                    "parcel": sale.parcel_id,
                     "judgment": sale.judgment_amount,
                     "assessed": sale.assessed_value,
                     "result": st.get(aid, {}),
@@ -92,10 +94,26 @@ def day_results(county: str, day) -> list[dict]:
 
 
 def main() -> None:
-    day = datetime.strptime(sys.argv[1], "%m/%d/%Y").date()
-    for county in SITES:
-        for row in day_results(county, day):
-            print(json.dumps(row))
+    first = datetime.strptime(sys.argv[1], "%m/%d/%Y").date()
+    last = datetime.strptime(sys.argv[2], "%m/%d/%Y").date() if len(sys.argv) > 2 and sys.argv[2] else first
+    counties = sys.argv[3:4] or list(SITES)
+    failed = False
+    for offset in range((last - first).days + 1):
+        day = first + timedelta(days=offset)
+        if day.weekday() >= 5:
+            continue  # no sales on weekends
+        for county in counties:
+            try:
+                rows = day_results(county, day)
+            except Exception as exc:  # keep going, but make the gap visible
+                failed = True
+                print(f"FAILED {county} {day}: {exc}", flush=True)
+                continue
+            print(f"DAY {county} {day}: {len(rows)}", flush=True)
+            for row in rows:
+                print(json.dumps(row), flush=True)
+    if failed:
+        sys.exit(1)
 
 
 if __name__ == "__main__":
