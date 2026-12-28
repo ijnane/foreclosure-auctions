@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-27T12:14:49-05:00",
+ "generated_at": "2026-12-28T16:18:51-05:00",
  "window": {
-  "start": "2026-12-27",
-  "end": "2027-01-17"
+  "start": "2026-12-28",
+  "end": "2027-01-18"
  },
  "counts": {
   "Orange": 146,
@@ -58,7 +58,7 @@
    "case_number": "2025-CC-009799-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "1942 CORNER GLEN DR",
@@ -89,7 +89,7 @@
    "id": "Orange|2025-CC-009799-O|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -132,7 +132,7 @@
    "case_number": "2023CA004265000000",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "100 EMERALD ISLE RD",
@@ -163,7 +163,7 @@
    "id": "Polk|2023CA004265000000|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -171,7 +171,7 @@
    "case_number": "2023CA004947000000",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "1121 SW 1ST ST",
@@ -202,7 +202,7 @@
    "id": "Polk|2023CA004947000000|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -210,7 +210,7 @@
    "case_number": "2023CA005296000000",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "1153 VIEW POINTE CIR",
@@ -241,7 +241,7 @@
    "id": "Polk|2023CA005296000000|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -249,12 +249,12 @@
    "case_number": "2024CA003487000000",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "569 KOALA DR",
    "city_zip": "POINCIANA, FL- 34759",
-   "judgment_amount": 272514.27,
+   "judgment_amount": 277583.22,
    "assessed_value": 208480.0,
    "parcel_id": "282724934010115170",
    "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
@@ -267,7 +267,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 131% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 133% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -280,7 +280,7 @@
    "id": "Polk|2024CA003487000000|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -288,7 +288,7 @@
    "case_number": "2024CA004043000000",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "409 EAGLE DR",
@@ -313,7 +313,7 @@
    "id": "Polk|2024CA004043000000|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -399,7 +399,7 @@
    "case_number": "2026CA001346A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "245 HILLCREST DR",
@@ -430,7 +430,7 @@
    "id": "Polk|2026CA001346A000BA|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -438,7 +438,7 @@
    "case_number": "2026CA001490A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "4018 COOGLE RD",
@@ -469,7 +469,7 @@
    "id": "Polk|2026CA001490A000BA|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Polk",
@@ -477,7 +477,7 @@
    "case_number": "2026CA001659A000BA",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "1857 KINGSMILL DR",
@@ -502,7 +502,7 @@
    "id": "Polk|2026CA001659A000BA|2026-12-28",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Lake",
@@ -684,7 +684,7 @@
    "case_number": "2025CA002445",
    "sale_time": "11:00 AM",
    "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
+   "status": "Canceled Notice of Bankruptcy",
    "plaintiff": "WELLS FARGO BANK NA",
    "defendant": "STEPHEN A VARY ET AL",
    "address": "37711 COUNTY ROAD 439",
@@ -713,7 +713,7 @@
    "id": "Lake|2025CA002445|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Lake",
@@ -881,10 +881,10 @@
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20653",
    "extra": {
     "address_candidates": [
+     "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)",
+     "1014 PARK CENTRAL CIR GROVELAND, 34736 (RAMIREZ JOSE A & JENNY N IBARRA)",
      "1205 DORA AVE TAVARES, 32778 (RAMIREZ JOSE & ROSE)",
      "917 OAK DR (RAMIREZ JOSE L)",
-     "1014 PARK CENTRAL CIR GROVELAND, 34736 (RAMIREZ JOSE A & JENNY N IBARRA)",
-     "30850 TULIP AVE EUSTIS, 32736 (RAMIREZ JOSE M & ANA I)",
      "744 CHACALL LOOP (RAMIREZ JOSE C K & AKIKO HIRAMATSU)"
     ],
     "flags": [
@@ -1092,7 +1092,7 @@
    "case_number": "2025-CC-002985-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "3045 CAPRI ISLE WAY",
@@ -1123,7 +1123,7 @@
    "id": "Orange|2025-CC-002985-O|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -1131,7 +1131,7 @@
    "case_number": "2025-CC-023215-O",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "730 MAROTTA LOOP",
@@ -1162,7 +1162,7 @@
    "id": "Orange|2025-CC-023215-O|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Orange",
@@ -1414,7 +1414,7 @@
    "case_number": "2025CC004464",
    "sale_time": "",
    "location": "Online",
-   "status": "Scheduled",
+   "status": "Closed or canceled",
    "plaintiff": "",
    "defendant": "",
    "address": "2040 LAKE RESERVOIR RD",
@@ -1445,7 +1445,7 @@
    "id": "Seminole|2025CC004464|2026-12-29",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Seminole",
@@ -2028,7 +2028,7 @@
    "case_number": "2025CA001329",
    "sale_time": "11:00 AM",
    "location": "Lake County Courthouse, 550 W. Main St., Tavares",
-   "status": "Scheduled",
+   "status": "Canceled Other",
    "plaintiff": "THE PLANTATION AT LEESBURG HOMEOWNERS ASSOCIATION INC",
    "defendant": "EDISON J URRUTIA ROMERO ET AL",
    "address": "25119 CRANES ROOST CIR",
@@ -2057,7 +2057,7 @@
    "id": "Lake|2025CA001329|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": false
+   "status_changed": true
   },
   {
    "county": "Lake",
@@ -4751,7 +4751,7 @@
    "address": "100 PARTRIDGE CIRCLE",
    "city_zip": "WINTER SPRINGS, FL- 32708",
    "judgment_amount": 331926.93,
-   "assessed_value": 197866.0,
+   "assessed_value": 203208.0,
    "parcel_id": "12-21-30-5DA-0000-4920",
    "case_url": "",
    "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=12-21-30-5DA-0000-4920",
@@ -4763,7 +4763,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 168% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 163% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -4864,7 +4864,7 @@
    "address": "805 LEOPARD TRL",
    "city_zip": "WINTER SPRINGS, FL- 32708",
    "judgment_amount": 367313.8,
-   "assessed_value": 230053.0,
+   "assessed_value": 236264.0,
    "parcel_id": "12-21-30-5DA-0000-3590",
    "case_url": "",
    "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=12-21-30-5DA-0000-3590",
@@ -4876,7 +4876,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 160% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 155% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -4903,7 +4903,7 @@
    "address": "1409 DELKEITH CV",
    "city_zip": "SANFORD, FL- 32771",
    "judgment_amount": 499191.57,
-   "assessed_value": 75000.0,
+   "assessed_value": 427707.0,
    "parcel_id": "32-19-31-524-0000-0190",
    "case_url": "",
    "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=32-19-31-524-0000-0190",
@@ -4915,7 +4915,7 @@
     "flags": [
      {
       "level": "info",
-      "text": "Judgment is 666% of assessed value, so likely little equity (assessed value often runs below market).",
+      "text": "Judgment is 117% of assessed value, so likely little equity (assessed value often runs below market).",
       "basis": "estimated"
      }
     ],
@@ -4981,7 +4981,7 @@
    "address": "1015 OHANLON CT",
    "city_zip": "OVIEDO, FL- 32765",
    "judgment_amount": 415182.74,
-   "assessed_value": 302422.0,
+   "assessed_value": 302136.0,
    "parcel_id": "26-21-31-503-0000-0630",
    "case_url": "",
    "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=26-21-31-503-0000-0630",
@@ -6531,7 +6531,7 @@
    "address": "492 NEWHOPE DR",
    "city_zip": "ALTAMONTE SPRINGS, FL- 32714",
    "judgment_amount": 209987.92,
-   "assessed_value": 326131.0,
+   "assessed_value": 326051.0,
    "parcel_id": "10-21-29-509-0000-1550",
    "case_url": "",
    "parcel_url": "https://www.scpafl.org/search/parcels/details?PID=10-21-29-509-0000-1550",
