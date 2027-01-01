@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-31T13:22:21-05:00",
+ "generated_at": "2027-01-01T13:41:32-05:00",
  "window": {
-  "start": "2026-12-31",
-  "end": "2027-01-21"
+  "start": "2027-01-01",
+  "end": "2027-01-22"
  },
  "counts": {
-  "Orange": 178,
+  "Orange": 179,
   "Osceola": 61,
   "Lake": 28,
-  "Polk": 110,
+  "Polk": 114,
   "Seminole": 46
  },
  "errors": {},
@@ -1904,7 +1904,7 @@
    },
    "id": "Osceola|2023 CA 003399 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1942,7 +1942,7 @@
    },
    "id": "Osceola|2025 CA 000478 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -1980,7 +1980,7 @@
    },
    "id": "Osceola|2025 CA 001097 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2018,7 +2018,7 @@
    },
    "id": "Osceola|2025 CA 001970 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2055,7 +2055,7 @@
    },
    "id": "Osceola|2026 CA 000784 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2100,7 +2100,7 @@
    },
    "id": "Osceola|2026 CA 000894 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -2137,7 +2137,7 @@
    },
    "id": "Osceola|2026 CA 002434 MF|2027-01-05",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -3163,7 +3163,7 @@
    "id": "Seminole|2024CA002291|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Seminole",
@@ -3241,7 +3241,7 @@
    "id": "Seminole|2026CA000240|2027-01-05",
    "first_seen": "2026-12-20",
    "is_new": false,
-   "status_changed": true
+   "status_changed": false
   },
   {
    "county": "Seminole",
@@ -4080,7 +4080,7 @@
    },
    "id": "Osceola|2025 CA 002646 MF|2027-01-06",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4117,7 +4117,7 @@
    },
    "id": "Osceola|2026 CA 000244 MF|2027-01-06",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4148,7 +4148,7 @@
    },
    "id": "Osceola|2026 CA 001288 MF|2027-01-06",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4568,7 +4568,7 @@
    },
    "id": "Osceola|2024 CA 002557 MF|2027-01-07",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4605,7 +4605,7 @@
    },
    "id": "Osceola|2026 CA 000013 MF|2027-01-07",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -4642,7 +4642,7 @@
    },
    "id": "Osceola|2026 CA 000919 MF|2027-01-07",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6929,7 +6929,7 @@
    },
    "id": "Osceola|2024 CA 002162 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -6967,7 +6967,7 @@
    },
    "id": "Osceola|2025 CA 000571 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7004,7 +7004,7 @@
    },
    "id": "Osceola|2025 CA 001335 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7041,7 +7041,7 @@
    },
    "id": "Osceola|2025 CA 001727 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7073,7 +7073,7 @@
    },
    "id": "Osceola|2025 CA 001922 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7110,7 +7110,7 @@
    },
    "id": "Osceola|2025 CA 002173 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7147,7 +7147,7 @@
    },
    "id": "Osceola|2025 CA 002625 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7185,7 +7185,7 @@
    },
    "id": "Osceola|2026 CA 000519 MF|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7222,7 +7222,7 @@
    },
    "id": "Osceola|2026 CA 001774 CI|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7259,7 +7259,7 @@
    },
    "id": "Osceola|2026 CA 001818 CI|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7301,7 +7301,7 @@
    },
    "id": "Osceola|2026 CA 001821 CI|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -7338,7 +7338,7 @@
    },
    "id": "Osceola|2026 CA 001826 CI|2027-01-12",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9464,7 +9464,7 @@
    },
    "id": "Osceola|2017 CA 001360 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9501,7 +9501,7 @@
    },
    "id": "Osceola|2025 CA 001585 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9546,7 +9546,7 @@
    },
    "id": "Osceola|2025 CA 001824 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9583,7 +9583,7 @@
    },
    "id": "Osceola|2025 CA 002078 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9614,7 +9614,7 @@
    },
    "id": "Osceola|2025 CA 002675 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9651,7 +9651,7 @@
    },
    "id": "Osceola|2025 CA 002914 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9688,7 +9688,7 @@
    },
    "id": "Osceola|2025 CA 003432 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9725,7 +9725,7 @@
    },
    "id": "Osceola|2025 CA 003812 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9763,7 +9763,7 @@
    },
    "id": "Osceola|2026 CA 000922 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9800,7 +9800,7 @@
    },
    "id": "Osceola|2026 CA 000930 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9837,7 +9837,7 @@
    },
    "id": "Osceola|2026 CA 001237 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9874,7 +9874,7 @@
    },
    "id": "Osceola|2026 CA 002114 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9911,7 +9911,7 @@
    },
    "id": "Osceola|2026 CA 002133 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -9949,7 +9949,7 @@
    },
    "id": "Osceola|2026 CA 002199 MF|2027-01-14",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -11145,8 +11145,8 @@
    "source_url": "https://foreclosurecalendar.lakecountyclerkfl.gov/sale_details.aspx?id=20649",
    "extra": {
     "address_candidates": [
-     "16525 MAJESTIC CT CLERMONT, 34711 (ROCHA RICHARD F & LILLIAN A)",
-     "151 BRIDGER TRAIL CT MINNEOLA, 34715 (ROCHA RICHARD F JR & LESLIE A)"
+     "151 BRIDGER TRAIL CT MINNEOLA, 34715 (ROCHA RICHARD F JR & LESLIE A)",
+     "16525 MAJESTIC CT CLERMONT, 34711 (ROCHA RICHARD F & LILLIAN A)"
     ],
     "flags": [
      {
@@ -12300,7 +12300,7 @@
    },
    "id": "Osceola|2024 CA 000737 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12345,7 +12345,7 @@
    },
    "id": "Osceola|2024 CA 001864 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12383,7 +12383,7 @@
    },
    "id": "Osceola|2025 CA 001130 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12420,7 +12420,7 @@
    },
    "id": "Osceola|2025 CA 001616 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12458,7 +12458,7 @@
    },
    "id": "Osceola|2025 CA 001907 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12489,7 +12489,7 @@
    },
    "id": "Osceola|2025 CA 002177 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12526,7 +12526,7 @@
    },
    "id": "Osceola|2025 CA 002511 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12563,7 +12563,7 @@
    },
    "id": "Osceola|2025 CA 003321 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12601,7 +12601,7 @@
    },
    "id": "Osceola|2025 CA 003480 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12638,7 +12638,7 @@
    },
    "id": "Osceola|2025 CA 003520 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12675,7 +12675,7 @@
    },
    "id": "Osceola|2025 CA 003811 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12712,7 +12712,7 @@
    },
    "id": "Osceola|2026 CA 001051 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12754,7 +12754,7 @@
    },
    "id": "Osceola|2026 CA 001813 CI|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -12791,7 +12791,7 @@
    },
    "id": "Osceola|2026 CA 002431 MF|2027-01-19",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14652,7 +14652,7 @@
    },
    "id": "Orange|2019-CA-001367-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14691,7 +14691,7 @@
    },
    "id": "Orange|2024-CA-007937-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14730,7 +14730,7 @@
    },
    "id": "Orange|2025-CA-008612-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14763,7 +14763,7 @@
    },
    "id": "Orange|2025-CA-011108-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14796,7 +14796,7 @@
    },
    "id": "Orange|2025-CA-012097-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14829,7 +14829,7 @@
    },
    "id": "Orange|2026-CA-005886-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14862,7 +14862,7 @@
    },
    "id": "Orange|2026-CA-006380-O|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14899,7 +14899,7 @@
    },
    "id": "Osceola|2025 CA 002742 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14938,7 +14938,7 @@
    },
    "id": "Osceola|2026 CA 000423 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -14970,7 +14970,7 @@
    },
    "id": "Osceola|2026 CA 000462 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15014,7 +15014,7 @@
    },
    "id": "Osceola|2026 CA 000772 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15052,7 +15052,7 @@
    },
    "id": "Osceola|2026 CA 000773 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15089,7 +15089,7 @@
    },
    "id": "Osceola|2026 CA 001171 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15127,7 +15127,7 @@
    },
    "id": "Osceola|2026 CA 001885 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15164,7 +15164,7 @@
    },
    "id": "Osceola|2026 CA 002770 MF|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15199,7 +15199,7 @@
    },
    "id": "Polk|2025CA001615A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15234,7 +15234,7 @@
    },
    "id": "Polk|2025CA002315A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15269,7 +15269,7 @@
    },
    "id": "Polk|2025CA002478A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15304,7 +15304,7 @@
    },
    "id": "Polk|2025CA003604A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15339,7 +15339,7 @@
    },
    "id": "Polk|2025CA003742A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15374,7 +15374,7 @@
    },
    "id": "Polk|2025CA004463A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15409,7 +15409,7 @@
    },
    "id": "Polk|2025CA005096A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15444,7 +15444,7 @@
    },
    "id": "Polk|2026CA001108A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15479,7 +15479,7 @@
    },
    "id": "Polk|2026CA001769A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15514,7 +15514,7 @@
    },
    "id": "Polk|2026CA002532A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15549,7 +15549,7 @@
    },
    "id": "Polk|2026CA002794A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15584,7 +15584,7 @@
    },
    "id": "Polk|2026CA003040A000BA|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15617,7 +15617,7 @@
    },
    "id": "Seminole|2025CA002831|2027-01-21",
    "first_seen": "2026-12-31",
-   "is_new": true,
+   "is_new": false,
    "status_changed": false
   },
   {
@@ -15650,6 +15650,185 @@
    },
    "id": "Seminole|2026CA000342|2027-01-21",
    "first_seen": "2026-12-31",
+   "is_new": false,
+   "status_changed": false
+  },
+  {
+   "county": "Orange",
+   "sale_date": "2027-01-22",
+   "case_number": "2026-CC-004472-O",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "3959 CESARE ST",
+   "city_zip": "ORLANDO, 32839",
+   "judgment_amount": 11671.06,
+   "assessed_value": 174391.0,
+   "parcel_id": "292316876800290",
+   "case_url": "https://selfservice.or.occompt.com/ssweb/web/integration/document/20260683830",
+   "parcel_url": "https://ocpaweb.ocpafl.org/parcelsearch/Parcel%20ID/292316876800290",
+   "source_url": "https://myorangeclerk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/22/2027",
+   "extra": {
+    "auction_id": "1534030",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "Pending",
+    "flags": [
+     {
+      "level": "warn",
+      "text": "Judgment is small for the property's value. This may be an HOA, condo or lien foreclosure where a mortgage survives.",
+      "basis": "estimated"
+     }
+    ],
+    "missing": [
+     "plaintiff",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://selfservice.or.occompt.com/ssweb/"
+   },
+   "id": "Orange|2026-CC-004472-O|2027-01-22",
+   "first_seen": "2027-01-01",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-22",
+   "case_number": "2025CA004586A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/22/2027",
+   "extra": {
+    "auction_id": "1531183",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2025CA004586A000BA|2027-01-22",
+   "first_seen": "2027-01-01",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-22",
+   "case_number": "2026CA000759A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/22/2027",
+   "extra": {
+    "auction_id": "1535287",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA000759A000BA|2027-01-22",
+   "first_seen": "2027-01-01",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-22",
+   "case_number": "2026CA002655A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Scheduled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/22/2027",
+   "extra": {
+    "auction_id": "1531187",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA002655A000BA|2027-01-22",
+   "first_seen": "2027-01-01",
+   "is_new": true,
+   "status_changed": false
+  },
+  {
+   "county": "Polk",
+   "sale_date": "2027-01-22",
+   "case_number": "2026CA003655A000BA",
+   "sale_time": "",
+   "location": "Online",
+   "status": "Closed or canceled",
+   "plaintiff": "",
+   "defendant": "",
+   "address": "",
+   "city_zip": "",
+   "judgment_amount": 0.0,
+   "assessed_value": null,
+   "parcel_id": "",
+   "case_url": "https://apps.polkcountyclerk.net/browserviewor/",
+   "parcel_url": "http://www.polkflpa.gov/CamaDisplay.aspx?OutputMode=Display&SearchType=RealEstate&Page=FindByID&ParcelID=",
+   "source_url": "https://polk.realforeclose.com/index.cfm?zaction=AUCTION&Zmethod=PREVIEW&AuctionDate=01/22/2027",
+   "extra": {
+    "auction_id": "1532176",
+    "plaintiff_max_bid": "Hidden",
+    "proof_of_publication": "",
+    "flags": [],
+    "missing": [
+     "plaintiff",
+     "assessed value",
+     "address",
+     "liens (code enforcement, taxes) not checked"
+    ],
+    "records_search_url": "https://apps.polkcountyclerk.net/browserviewor/"
+   },
+   "id": "Polk|2026CA003655A000BA|2027-01-22",
+   "first_seen": "2027-01-01",
    "is_new": true,
    "status_changed": false
   }
